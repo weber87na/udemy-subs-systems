@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1363378:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1363378",
+    "slug": "linux-for-network-engineers-practical-linux-with-gns3",
+    "title": "Linux for Network Engineers: Practical Linux with GNS3",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 119,
+    "articles": 6,
+    "cues": 8870
+  },
+  "lectures": [
+    {
+      "lectureId": "8124916",
+      "title": "Welcome to the course!",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8124916.json",
+      "sha256": "2e0b582441621d76056d02d70c0b55468498bd2108ba6b35da07d77190a6db92",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "21863238",
+      "title": "Answering your questions",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/21863238.json",
+      "sha256": "ba1ba3bdab6ef51c10957c7894da74776e7fb046d746617905202ae238b5dee1",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "18173620",
+      "title": "Udemy Tips and Tricks",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/18173620.json",
+      "sha256": "186e3a3a01eafc55614217522011d1e5984110ade04ee8238bfeae09921fab9e",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "8102356",
+      "title": "Need to build your own GNS3 topology?",
+      "section": 2,
+      "status": "article"
+    },
+    {
+      "lectureId": "8102374",
+      "title": "NOS Linux shells - Cisco, Arista, Cumulus Linux",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/8102374.json",
+      "sha256": "bf7c358bc645d6b64d3b0b224b883ad9c4cb12987fc9bc6ff5fdc15ebf9b9413",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "8102376",
+      "title": "Linux Network Operating systems: Cisco, Arista  and more",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/8102376.json",
+      "sha256": "f4d0f0b52b1ef9c31b26e6b58374ca01c3c482119fbd813dbe41ee4eb54cc977",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "8102378",
+      "title": "Cisco IOS Linux commands (Part 1)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/8102378.json",
+      "sha256": "c8a823d1bd9d882449e4ac12025e3b4c17540008bbdb5cb0896ca93d3afdba33",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "8102380",
+      "title": "Cisco IOS Linux commands (Part 2)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/8102380.json",
+      "sha256": "9ca019c048d788abe73e3be0b657407297eb455e968757505d7ab0a44c53616f",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "8111480",
+      "title": "It's just a CLI",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/8111480.json",
+      "sha256": "7a86c700cbd86cb39d630ccc6e315b497e82305388e2ec0407bfda998b6ca9e1",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "8117528",
+      "title": "Rise of the machines",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/8117528.json",
+      "sha256": "c681b17a126f9667ec94204a1151eb3af65741bc72528b54064a914699ee2e32",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "8111432",
+      "title": "DHCP Server",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8111432.json",
+      "sha256": "9d51f307fe4a3b116299318d8619f1ffcef6660a8d0dd273fd774d3102eafbb4",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "8111434",
+      "title": "DHCP Client",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8111434.json",
+      "sha256": "549bc38200d54dad412d70d7cbe48aa78a62b5b36a398c537ebbd9a9a08f1894",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "8111436",
+      "title": "NAT and Internet testing",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8111436.json",
+      "sha256": "9b0cae8e24353054e509b615d20e23b694b07ebfc3ca2c58ae9d5bb2096e1171",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "8111438",
+      "title": "Static Linux Docker Container PC",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8111438.json",
+      "sha256": "0903f3fa1820c8a79fb632e750b5613383355ec245b19a075f1d7bef2e101c47",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "8111440",
+      "title": "Network Testing: DHCP, Static, DNS, Internet",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8111440.json",
+      "sha256": "a3c373c9bc59f625f324952eac47f25fa85e73be060fa3601e722752fd4eb21a",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "8111442",
+      "title": "Ubuntu Desktop QEMU VM",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8111442.json",
+      "sha256": "3e03c9f245a6be323f0d66d8a5b1aa0e0481116154c2e5218d9f18d18a9ce784",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "8151340",
+      "title": "Ubuntu Server Download and VMware import",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8151340.json",
+      "sha256": "2016ba2bbe0b9c4ee840dcbccd7cbf5ebf1790732798e2565436a6a328b37bac",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "8151342",
+      "title": "Ubuntu Server installation",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8151342.json",
+      "sha256": "63c7945d266b13d7324fbc3aa3fedcdafbc71dc1d88023cb018a4ef8e6b6eb16",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "8151344",
+      "title": "Integrate Ubuntu Server Virtual Machine with GNS3",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8151344.json",
+      "sha256": "5a49b1022036f7f377b7f471f578e86b593be537ee807521f2802e8f23560e8f",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "8151346",
+      "title": "Ubuntu Server: Manual IP address configuration and testing",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/8151346.json",
+      "sha256": "a5c92d29ebb50671a5033d0aaa43451708dcbf6d6bed3b4f682fdc85b858c9b6",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "8261044",
+      "title": "Theory or labs?",
+      "section": 4,
+      "status": "article"
+    },
+    {
+      "lectureId": "8151358",
+      "title": "Which Linux distro should you learn?",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/8151358.json",
+      "sha256": "b580b24a2e28c33924a0548a8f14e8b0af20b76989b92d1e76fe23295565427f",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "8151360",
+      "title": "Red Hat, CentOS and Fedora",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/8151360.json",
+      "sha256": "91ad992f0e827c7e1b00e5229169401a439757da0d2b6e405e446106773fe65f",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "8151362",
+      "title": "Debian, Ubuntu, Mint",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/8151362.json",
+      "sha256": "35a39c99a4bb29c3946db7d9937b3a91b5997580aa72e8368f4c0d1e4f365f05",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "8151364",
+      "title": "Why Text Editors?",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/8151364.json",
+      "sha256": "f74547c910e4c1f576eb7388b513d3704d49c98d66b1f36200595cb23e8df29d",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "8151366",
+      "title": "nano and vi introduction",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/8151366.json",
+      "sha256": "0806f704d8590c209a00385c060723616afaad4bcfcac2f448e4c9d03c8ca4f8",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "8151368",
+      "title": "vi shortcuts and why learn vi?",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/8151368.json",
+      "sha256": "c90e05ddd7faa67715b4e6a0a314d42122fa45ce5235d86ddb24cc403c056766",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "8151370",
+      "title": "nano overview and shortcuts",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/8151370.json",
+      "sha256": "2efc821e4dcdafdd11764f2022670dfee1e9643f356d340d4a66856cd5a5be17",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "8170540",
+      "title": "Interactive VIM Tutorial",
+      "section": 6,
+      "status": "article"
+    },
+    {
+      "lectureId": "8117518",
+      "title": "Root = power",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/8117518.json",
+      "sha256": "b176916cf4955d867baa457d6c1efb076d4932b29fe94f97183a8af94d8dcc7a",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "8161768",
+      "title": "Linux Prompt Basics",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/8161768.json",
+      "sha256": "002c77fe6a75d9258e39edf11fa0b8a6a44119205aee7dac6b0faf0d393f123a",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "8117522",
+      "title": "Get Help! And Version determination",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/8117522.json",
+      "sha256": "5758572cf03cc57fca6ed6b9a916b4aac510c69e8e22a87e4b542e68f80aa9a1",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "8117524",
+      "title": "Fix GNS3 issue",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/8117524.json",
+      "sha256": "c17cf5c1f2a597b3ffac1504d5d4c3e9d5a070042cefa58248faefe6a9c033c9",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "8117526",
+      "title": "ifconfig deprecated",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/8117526.json",
+      "sha256": "e9902453dfb1926f7443678266dc06683c07e7d050a4f15f9aa799fb91058f94",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "8151384",
+      "title": "File Systems",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/8151384.json",
+      "sha256": "0907950489315d00cc15de52035482b774a7deb91106153207a85a993351e91b",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "8151386",
+      "title": "tree and directories",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/8151386.json",
+      "sha256": "889c8fdc7d4dbdc7e0958b9403a880f79a64e7c9f1a8092a7ad5c44e1c73e630",
+      "cueCount": 112
+    },
+    {
+      "lectureId": "8154018",
+      "title": "Linux Directory Hierarchy Part 1",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/8154018.json",
+      "sha256": "74599fc1c51076aeff1a03c7bf8124201b32a7cfd03222dba2a6ab1aaad96661",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "8161770",
+      "title": "Linux Directory Hierarchy Part 2",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/8161770.json",
+      "sha256": "200154f3b87017e8c3cb4a8f24f8432a86cf67967761d5234b4776593c91d93c",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "8161772",
+      "title": "Linux Directory Hierarchy Part 3",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/8161772.json",
+      "sha256": "9e7a2e62e364dfc8e82da4abb537f0b1ea650b00dc1927f4e88ee5486cbf7f7b",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "8161966",
+      "title": "ls. help, man, grep, more and less",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/8161966.json",
+      "sha256": "c1040f742eb54184d0db2ddbb901e9937f17db4bfe8d683db02883b15428ea37",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "8161970",
+      "title": "Abbreviated and long arguments, owners, groups and permissions",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/8161970.json",
+      "sha256": "a5dc6b5ef291dc57e3683c9f6046817779fae68537465e529abac3b3365f2a62",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "8161974",
+      "title": "Owners, groups and basic permission example",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/8161974.json",
+      "sha256": "cde536a58b7b0f2c558fcf36e8683fe04a0c1b055d8cec1a9e1279673df500cc",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "8161976",
+      "title": "Linux is about choice: cat. less, more",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/8161976.json",
+      "sha256": "54220c70c44b0104efdb6f80c1d409414f5b74d9e56000ae7e5b6effdb5b01c8",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "8161986",
+      "title": "Copy, move and delete part 1",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/8161986.json",
+      "sha256": "5c3c35ea81248f0781a9f314705f26649607d3adeaed0e36767ce2b2ee71c843",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "8161988",
+      "title": "Copy, move and delete Part 2",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/8161988.json",
+      "sha256": "05ac811dcc8c4074c68e40ad2ba8bad880d8da1cdacfc345faec8f794e3e5165",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "8161990",
+      "title": "Never do this!",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/8161990.json",
+      "sha256": "84402bf80589f15b3879f6b488bc9370925db40190744b696ae2d9800e9dc59b",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "8170550",
+      "title": "Introduction",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8170550.json",
+      "sha256": "78a67b910f18665fac705f387a855e3e34eede5e4931889056b0d0ab2fa2647e",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "8170552",
+      "title": "Why?",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8170552.json",
+      "sha256": "bcc1298f1a485b953755a872f3825d14077fb12d4ffcaea57d07109321975b6d",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "8170556",
+      "title": "Shells, Home Directories, Groups",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8170556.json",
+      "sha256": "041b7b7c13baa507a9c4e582e66305b9c0b3bf10349f0979d2729b7db608d5b9",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "8170558",
+      "title": "bash, home directories and permissions",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8170558.json",
+      "sha256": "1d0dc19fe6703a29e55d90245ff80d2287a57c0f42eca6fc3a07e6fcf0974953",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "8203582",
+      "title": "Add users",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8203582.json",
+      "sha256": "6f35c87070e67cd370de6956fbc1e0a26f8c50b593306a57427e9b0339ce4a68",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "8203584",
+      "title": "Modify users",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8203584.json",
+      "sha256": "fbe7a0462175e0ba96e133b7d66be40743ae522cc1feeb544f5a5d5e67897f29",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "8203588",
+      "title": "Groups",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8203588.json",
+      "sha256": "33ed833de8cdadb0d7b2f316d2c602da08ac3f75c95186141da8f786b3a5aa52",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "8203590",
+      "title": "Passwords",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8203590.json",
+      "sha256": "8134ffb7dd287632042abcbc61b2443c8ca1823b8f3ca45f923c251dcd7ce068",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "8203594",
+      "title": "Password Settings",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/8203594.json",
+      "sha256": "a91b57bfa23a96da29196394aae47a7fc2dee63052c1215584904c6f7a7bed69",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "8398548",
+      "title": "Linux Permissions Part 1: Introduction",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/8398548.json",
+      "sha256": "856adaeb9bf9dc5227942d6b86785049ba2743247faa16ab336c3c804dc975ea",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "8398552",
+      "title": "Linux Permissions Part 2",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/8398552.json",
+      "sha256": "6681009096d92afd34d984225fa117530529056623a415cf841804b5c34f7393",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "8398554",
+      "title": "Linux Permissions Part 3",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/8398554.json",
+      "sha256": "bd488d1296b51cf3dec4c8d97ff850999db1f32d90d5337b3dab7b0b176dcc38",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "8398556",
+      "title": "Linux Permissions Part 4: Absolute Permissions",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/8398556.json",
+      "sha256": "0684fe0072792e3191d2b6b5a1af4e9ef1d2783cc73d9426bf943ef835f6e970",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "8398560",
+      "title": "Linux Permissions Part 5: Relative Permissions",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/8398560.json",
+      "sha256": "82a4b033234c7e0eeab87d41ffcea25cd8b738ab16d8122571a58d49901ae1d1",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "8203696",
+      "title": "Linux Processes Part 1",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/8203696.json",
+      "sha256": "7df59e458b502351fde3373ff44e29bc3cfea6fde3fe9be0699cbff51c2468e1",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "8398506",
+      "title": "Linux Processes Part 2",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/8398506.json",
+      "sha256": "3fad119c395feaffad1e8cfeaf34699e50ceb751b2bf71be435e60a0aba3cb3c",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "8398538",
+      "title": "Software Install Part 1",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/8398538.json",
+      "sha256": "0a429ac2356b89fdc554334b810b9e4221d15a1d3cfda4c7efc16f67632ff5f1",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "8398540",
+      "title": "Software Install Part 2",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/8398540.json",
+      "sha256": "ff0a36d18ef1255305711b71910213229de4b5559b3db22f1f4bf2f25be79e76",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "8203702",
+      "title": "Use Linux practically",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/8203702.json",
+      "sha256": "b3c8cc0a8820ba9c7309a7ae2265cf0b16b7d8f19d09c994fa4399e0799c2444",
+      "cueCount": 2
+    },
+    {
+      "lectureId": "8203704",
+      "title": "Find and install a TFTP server",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/8203704.json",
+      "sha256": "93eb9032f2391d9b25d84e291d6c0f5fcb205fa316a3f42d3666c6c5f29fbc15",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "8203706",
+      "title": "Configure and test TFTP",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/8203706.json",
+      "sha256": "89d220d1ee1e1164a76bcc4499193f97752f59841acc854fe42b132d5f8f1bdf",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "8210198",
+      "title": "Dnsmasq introduction",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/8210198.json",
+      "sha256": "806bc323fa201af72412da7af6d5df0d4ac99d8b182829dd455951941836669b",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "8210200",
+      "title": "Dnsmasq install and configuration",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/8210200.json",
+      "sha256": "f1a3eb22f2709480e9e7c172e676cc06bdc43aa7fd3a2157cf7fc6478630336c",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "8210202",
+      "title": "Testing and Wireshark captures",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/8210202.json",
+      "sha256": "20434b9d3d827573206de8ceca8fcf5e0c85ea461ba228b12e0d9272d85d24d5",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "8210206",
+      "title": "Cisco Router using dnsmasq DNS server",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/8210206.json",
+      "sha256": "51d053f0c43e64b3482c6f3040ebd480013e3f2b46a9a2d31fb5fb4622f78eb6",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "8210212",
+      "title": "Configure and test Linux DHCP server",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/8210212.json",
+      "sha256": "9c706b45cec351dd257d61281d71c028e52b8b2a91273cf814bf9d7b6c4b16af",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "8210214",
+      "title": "Test network with extra host",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/8210214.json",
+      "sha256": "0a410196bc3ea03aeb089d5160caa3c9cd1b4fcb60e0367b7041f59d6d8b3f53",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "8210216",
+      "title": "View address leases",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/8210216.json",
+      "sha256": "1b34298d39fceb39845539d0a6481eb1162442d377401cb8304b0e536031359c",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "8210446",
+      "title": "Replace GNS3 switch with a Linux Switch",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/8210446.json",
+      "sha256": "47f284336d7b2438bd9e71d7c7a69a6b9695c6f7be09b54d6d05570268ae5887",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "8154002",
+      "title": "Free access: Cumulus Linux Course",
+      "section": 19,
+      "status": "article"
+    },
+    {
+      "lectureId": "8124920",
+      "title": "Additional Content",
+      "section": 19,
+      "status": "article"
+    },
+    {
+      "lectureId": "8141731",
+      "title": "SDN Linux networks",
+      "section": 20,
+      "status": "article"
+    },
+    {
+      "lectureId": "8131226",
+      "title": "Docker, Open vSwitch, SDN and OpenFlow Part 1",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131226.json",
+      "sha256": "f338a43b1c7bfe7315f5edb1e1252f580c559ec7ab4915018af2d232de911a70",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "8131234",
+      "title": "Docker, Open vSwitch, SDN and OpenFlow Part 2",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131234.json",
+      "sha256": "9061fedd4e117d309ae48b82af44dee448ee023f1ce155cd1bb7b9f049cc5a5a",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "8131236",
+      "title": "Docker, Open vSwitch, SDN and OpenFlow Part 3",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131236.json",
+      "sha256": "a1961c567facecf48c3d5578747468750adf2cd7113b7a8d35dce057ce6a55a2",
+      "cueCount": 171
+    },
+    {
+      "lectureId": "8131238",
+      "title": "Docker, Open vSwitch, SDN and OpenFlow Part 4",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131238.json",
+      "sha256": "e60ffdde93a563af49b624abc307a6fea996320ba6db4fd1a25089cb620db50b",
+      "cueCount": 129
+    },
+    {
+      "lectureId": "8131240",
+      "title": "Docker, Open vSwitch, SDN and OpenFlow Part 5",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131240.json",
+      "sha256": "bd03e2e3ffab307588b439fb34698d5cc35e5bd20635cd3dbb56a6a7951ecd71",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "8131242",
+      "title": "Docker, Open vSwitch, SDN and OpenFlow Part 6",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131242.json",
+      "sha256": "571c02dc474e76616fca8a39f591af32d601c96f806a78c9dce78759023a62aa",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "8131244",
+      "title": "Docker, Open vSwitch, SDN and OpenFlow Part 7",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131244.json",
+      "sha256": "d236b993dfce28a72be67bbc812ec502f5358baaef78c2c27507fe5004271535",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "8131334",
+      "title": "SDN Part 1: Ubuntu Docker Container, OpenDaylight, Python",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131334.json",
+      "sha256": "91d432f71db8c555f35a063f6092d8d16cfa38343d602781ddf63e84a97d5d5f",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "8131348",
+      "title": "SDN Part 2: Ubuntu Docker Container, OpenDaylight, Python",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131348.json",
+      "sha256": "8d498a6a0093629aa5e07c40cc1c0486988f36b7b99b96f49908fd9614e76dfd",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "8131356",
+      "title": "SDN Part 3: Ubuntu Docker Container, OpenDaylight, Python",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131356.json",
+      "sha256": "b803d9766b9d674f0e08f91fd469dd27a944e6497a80611c5d5f7cce82181ef2",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "8131360",
+      "title": "SDN Part 4: Ubuntu Docker Container, OpenDaylight, Python",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131360.json",
+      "sha256": "06fd88ac8670f1e02c03ea1d97c834bfbe528564ea735868413b9bd7644582e4",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "8131380",
+      "title": "GNS3 Talks: Create a Docker based network using OVS and Linux Containers",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131380.json",
+      "sha256": "b9ef725bd1ae23f85810981ef6e848037822e97750eef07f3d26dc2890797598",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "8131384",
+      "title": "OpenFlow captures using Wireshark, Docker containers, OpenDaylight",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131384.json",
+      "sha256": "27a730668e12c43774b310ebc9c2fb2c6c71a9bb06e80cd8f7e130ac178c7443",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "8131390",
+      "title": "OpenFlow FLOW MOD, PACKET IN, PACKET OUT & more captures using Wireshark",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/8131390.json",
+      "sha256": "cebba21c58b8e1f3942b33c48e2bd7fa8f53debee388bd401f6e88916e9c0ce2",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "19772994",
+      "title": "GNS3 Installation",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/19772994.json",
+      "sha256": "1e0c65439b52bf9898d12fb25146e37ac8324e801141618474111c0c00e31726",
+      "cueCount": 231
+    },
+    {
+      "lectureId": "19773002",
+      "title": "GNS3 Install: VMware Workstation Pro",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/19773002.json",
+      "sha256": "6336a1f71aa5a19985ccc5960d95c45035df0073f147a3b7bd47494da26bdc76",
+      "cueCount": 275
+    },
+    {
+      "lectureId": "19773006",
+      "title": "Download Cisco IOS images and use in GNS3",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/19773006.json",
+      "sha256": "1a2af9ea91f06741c88a66b0d79fe929630e15d41b7e590cd21112279ba339c5",
+      "cueCount": 267
+    },
+    {
+      "lectureId": "19773042",
+      "title": "CML (VIRL 2.0) Install Part 1",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/19773042.json",
+      "sha256": "5d607be5acc4ea3e8d6e30b3e535dc7108376726c238b44a8c776ffd40595532",
+      "cueCount": 416
+    },
+    {
+      "lectureId": "19773044",
+      "title": "CML (VIRL 2.0) Install Part 2",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/19773044.json",
+      "sha256": "4f6cb6c0a03dafcac469e243038fc078cba07e92cbeea6a5fe6c7dfa1957f129",
+      "cueCount": 157
+    },
+    {
+      "lectureId": "19773046",
+      "title": "EVE-NG Installation",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/19773046.json",
+      "sha256": "8ec4ce76cf55cb17597b7ddc9968d7542ff32fb33aade91f8a8c660c7f91aa19",
+      "cueCount": 281
+    },
+    {
+      "lectureId": "19773050",
+      "title": "EVE-NG Cisco Images",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/19773050.json",
+      "sha256": "545e260391f83b438063dd8909d1d59180ed1757cf3ae20634b7327188900e76",
+      "cueCount": 333
+    },
+    {
+      "lectureId": "19773054",
+      "title": "DevNet: Free CML",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/19773054.json",
+      "sha256": "5d9df40c68a9a6fa2f7fa217c4cc2897353507642cff334ab218462c1f50bd9c",
+      "cueCount": 252
+    },
+    {
+      "lectureId": "8934554",
+      "title": "GNS3 2.1 Install Part 1: Components and software requirements",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934554.json",
+      "sha256": "f7a97a39279437603ce4d047f08343c0f059e0d971b6522990804fe39f9325a4",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "8934568",
+      "title": "GNS3 2.1 Install Part 2: GUI install",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934568.json",
+      "sha256": "456c139afe88afe4a6f9a39291c3ecd8056b7ea7853ee427da99f611d23ba8cb",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "8934570",
+      "title": "GNS3 2.1 Install Part 3: Troubleshooting GNS3 installation issues Windows 10",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934570.json",
+      "sha256": "0d44a9996ed5ae6ae1667f994cc4d73d6e9e4586c2753ad86a2cbe8fa7affa98",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "8934580",
+      "title": "GNS3 2.1 Install Part 4: Basic GNS3 Network (your first network)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934580.json",
+      "sha256": "9bbb1e9024749217fe1bbcbe9dd0c0e2337f387ad238f1d6a39cd11d5e8b4f47",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "8934582",
+      "title": "GNS3 2.1 Install Part 5: Where do I get Cisco IOS images?",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934582.json",
+      "sha256": "df4d25ce962de2bb69fbf7003303a4f652d9fa1c0921a012c02534108ca3ce6e",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "8934586",
+      "title": "GNS3 2.1 Install Part 6: Cisco IOS network using Dynamips",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934586.json",
+      "sha256": "b545c5ea352a6f16bb67e123b8740f4bea328e27766b1dec19aa040ecd012142",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "8934612",
+      "title": "GNS3 2.1 Install Part 7: GNS3 VM, VIRL and switching",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934612.json",
+      "sha256": "8c940d497c31b63cc53220b8e9d49c3d46ffeeb8ff104a8d5d6c7071b58128aa",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "8934620",
+      "title": "GNS3 2.1 Install Part 8: GNS3 VM, VMware 14 issues",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934620.json",
+      "sha256": "b08ba7f5946afef6e26654880a1f17b22b36c677d4915f7858f958fbefade395",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "8934622",
+      "title": "GNS3 2.1 Install Part 9: Cisco VIRL IOSv import into GNS3",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934622.json",
+      "sha256": "ccfdda1f70c2f3530e569d5e88baa6be8480d23d8bb470b0c2ab9d9e0c33e4a9",
+      "cueCount": 130
+    },
+    {
+      "lectureId": "8934624",
+      "title": "GNS3 2.1 Install Part 10: Cisco VIRL and Dynamips network!",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8934624.json",
+      "sha256": "b0319956cd1c6e83ebc5137a913a0d16b4c406e9b217527e5e9868f97614598b",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "8102398",
+      "title": "Network Automation Container Part 1",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102398.json",
+      "sha256": "e462a027138e324bb778aca7f581e10bd014f90e14252c91cbd4bf2a6689037b",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "8102400",
+      "title": "Network Automation Container Part 2",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102400.json",
+      "sha256": "02a4ea12be4e1bd7701a8e4c11435f45863e3b01d1a637ac7eb9d0b0352a3e7f",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "8102402",
+      "title": "Ubuntu Docker Container Part 1",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102402.json",
+      "sha256": "f3e00c69086961d3669942a3b1bf641e2ca8b2b0546e27b6b22e5bc54c43411b",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "8102404",
+      "title": "Ubuntu Docker Container Part 2",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102404.json",
+      "sha256": "f7e4e5975b98e32a9f65fb3002456acdf2c9024cc16cd98c59764016c8a201c6",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "8102406",
+      "title": "Ubuntu Docker Container not getting DHCP IP address troubleshooting (Part 1 )",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102406.json",
+      "sha256": "489ea4e3162618df8207f405346c0495edd08a98d3b7395b2975e11c1cfa34c1",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "8102410",
+      "title": "Ubuntu Docker Container not getting DHCP IP address troubleshooting (Part 2)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102410.json",
+      "sha256": "61a149993360006abc2dea7cbb597c1d5241e28591da5070aed622b13a3840f9",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "8102412",
+      "title": "Nexus 9K import and configuration (Part 1)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102412.json",
+      "sha256": "ec2da0b4738d23c7120dfbd22f6f508c95e3e6cf2e5f0d864f6d1e507fbd6f08",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "8102414",
+      "title": "Nexus 9K import and configuration (Part 2)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102414.json",
+      "sha256": "13bb98905f068a10f3ab34dd6e6446ad3aae811ef18e6fc8198b8a4239b5564b",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "8102416",
+      "title": "Cumulus Linux import and configuration (Part 1)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102416.json",
+      "sha256": "1713e0757afab6f5b0b1523b96e7ac6ab606a28ebfbf14c8956f39890cb4fb4d",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "8102420",
+      "title": "Cumulus Linux import and configuration (Part 2)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102420.json",
+      "sha256": "f3173b7263661b5886ad089f78413b70bc946a38a955de63cade935cbf6662a5",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "8102422",
+      "title": "Cumulus Linux Import and Configuration (Part 3)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102422.json",
+      "sha256": "cb98b6b397cb45e17582c36acb87cfae72247ce2a1833822203f775bf91d79a3",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "8102428",
+      "title": "Arista import and configuration (Part 1)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102428.json",
+      "sha256": "68ab8aff85504e409e70db588e38d74134c7163bbe5285ab60fd962298b56438",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "8102430",
+      "title": "Arista import and configuration (Part 2)",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102430.json",
+      "sha256": "bcae3a97caa7a2a578dea589e5fac32c571506cc58716de18143041b7ccf0d98",
+      "cueCount": 126
+    },
+    {
+      "lectureId": "8102434",
+      "title": "Ubuntu Desktop Qemu VM appliance",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8102434.json",
+      "sha256": "fe4d234941caa3432e93e238eaa76cffbd36119100b0ce67caff79c612e16f67",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "8118656",
+      "title": "GNS3 NAT Node",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/8118656.json",
+      "sha256": "ff50e436cb831f9da89383513d84ba5d03c7393990163fc8b5bd7673ddd56f54",
+      "cueCount": 100
+    }
+  ]
+}

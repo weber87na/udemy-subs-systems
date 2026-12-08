@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "title": "Udemy 繁中字幕：C 語言／系統／Linux／工具",
+  "courses": [
+    {
+      "courseId": "3559743",
+      "slug": "git-with-visual-studio-code",
+      "title": "Git with Visual Studio Code",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 17,
+        "articles": 1,
+        "cues": 723
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-systems/releases/download/course-3559743-v1.0.0/course-3559743-zh-Hant-v1.0.0.zip",
+        "sha256": "7e711099c51c58e01beed29f1a131839dd3e629932123e0eea1202c4cffffd56",
+        "bytes": 51270
+      }
+    },
+    {
+      "courseId": "2006382",
+      "slug": "image-processing-from-ground-uptm-in-c",
+      "title": "{ C } Digital Image Processing From Ground Up™",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 58,
+        "articles": 1,
+        "cues": 5115
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-systems/releases/download/course-2006382-v1.0.0/course-2006382-zh-Hant-v1.0.0.zip",
+        "sha256": "c2aed53890fd397411e7e346231baba69419229b55451f84655b1a030aee1ccd",
+        "bytes": 337719
+      }
+    },
+    {
+      "courseId": "2665668",
+      "slug": "c-language-deep-learning-from-ground-uptm",
+      "title": "{ C Language } Deep Learning From Ground Up™",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 51,
+        "articles": 0,
+        "cues": 4515
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-systems/releases/download/course-2665668-v1.0.0/course-2665668-zh-Hant-v1.0.0.zip",
+        "sha256": "afdccb59f95e338e548039fa23a06beca550c785bcf3b03e12614ec41b11b543",
+        "bytes": 277128
+      }
+    },
+    {
+      "courseId": "1446232",
+      "slug": "digital-signal-processing-dsp-from-ground-uptm-in-c",
+      "title": "Digital Signal Processing  (DSP)  From Ground Up™ in  C",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 91,
+        "articles": 1,
+        "cues": 6254
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-systems/releases/download/course-1446232-v1.0.0/course-1446232-zh-Hant-v1.0.0.zip",
+        "sha256": "92723a0f50c2524a8d1d6cc7a3222fe7b61daa960674cfb2a5e55c52bde57541",
+        "bytes": 384587
+      }
+    },
+    {
+      "courseId": "3811642",
+      "slug": "prep-for-the-lpic-1-exam-101-500-linux-system-administrator",
+      "title": "Prep for the LPIC-1 Exam 101-500: Linux System Administrator",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 102,
+        "articles": 23,
+        "cues": 8130
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-systems/releases/download/course-3811642-v1.0.0/course-3811642-zh-Hant-v1.0.0.zip",
+        "sha256": "23c94faf1bcf4c1ba130d0a6e63a464de14b46a5bd449d98ee4a5eb80e35f9e0",
+        "bytes": 569662
+      }
+    },
+    {
+      "courseId": "1363378",
+      "slug": "linux-for-network-engineers-practical-linux-with-gns3",
+      "title": "Linux for Network Engineers: Practical Linux with GNS3",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 119,
+        "articles": 6,
+        "cues": 8870
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-systems/releases/download/course-1363378-v1.0.0/course-1363378-zh-Hant-v1.0.0.zip",
+        "sha256": "406b9e48fc2f1df2204c5c831a35179736f97dad71c125339e1a3cbdbd04de51",
+        "bytes": 572948
+      }
+    },
+    {
+      "courseId": "4868846",
+      "slug": "creating-a-c-compiler-from-scratch-module-1",
+      "title": "Developing a C Compiler From Scratch - Module 1",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 102,
+        "articles": 0,
+        "cues": 10496
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-systems/releases/download/course-4868846-v1.0.0/course-4868846-zh-Hant-v1.0.0.zip",
+        "sha256": "94f319046a38f11dd3a5c16763080de32c3c72d8744229655c72c40c500ccc26",
+        "bytes": 637491
+      }
+    }
+  ]
+}

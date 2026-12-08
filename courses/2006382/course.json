@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:2006382:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "2006382",
+    "slug": "image-processing-from-ground-uptm-in-c",
+    "title": "{ C } Digital Image Processing From Ground Up™",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 58,
+    "articles": 1,
+    "cues": 5115
+  },
+  "lectures": [
+    {
+      "lectureId": "13544572",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13544572.json",
+      "sha256": "82cf80690bad9fc5d641adc050c27b84dc63f383eac3b5f5a2be10c5ab1c077b",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "13581118",
+      "title": "Installing our Development Environment",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13581118.json",
+      "sha256": "44de48f856cf77198bac34ac5a6f59fb4e471cc40710e65c75797a2e2565cad7",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "13581110",
+      "title": "Overview of CodeBlocks",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13581110.json",
+      "sha256": "f58b8fddb1a4d0ccb06eb3a46b7a4869482af52dbd1057bc83cf6a4e3299247d",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "13544640",
+      "title": "Overview of Image Processing",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13544640.json",
+      "sha256": "a639e3bb49ffb0a62b83f9164d2338d0bebc6a225185180c7240827d4c629729",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "13544868",
+      "title": "Understanding Image Color and Resolution",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13544868.json",
+      "sha256": "070f9d97daae4bc051138c51590ff51f7463b5e74ff9807603802e3d5d2b1c42",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "13545022",
+      "title": "Understanding Image Formats and Data types",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13545022.json",
+      "sha256": "73f9dffdd2e3b542d08140f2e61a096adf8f37709d14ffcbed3d81a2295d06bd",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "13563900",
+      "title": "The Bitmap Format",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13563900.json",
+      "sha256": "2e46b4ce8d80a982540bed5974ae618b8aadacace2001d016000274b12ea41fb",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "13563916",
+      "title": "Coding : Opening and Copying an Image",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13563916.json",
+      "sha256": "4367dc6d4458d7a564baf26e39cc881fce1a181c6e4a143d07856676fe7c68d3",
+      "cueCount": 163
+    },
+    {
+      "lectureId": "13563922",
+      "title": "Coding : Creating an ImageReader and ImageWriter Function",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13563922.json",
+      "sha256": "6ead6ebc3f8835f622782f85b353795b7d0bc73ea8e04f0736f78b85ddf05195",
+      "cueCount": 286
+    },
+    {
+      "lectureId": "13564048",
+      "title": "Coding : Converting an RGB Image to a Grayscale Image",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13564048.json",
+      "sha256": "d84f6faf97eddc24cd396c52986d7c8f29d55285993921232d003bd0ab21af7f",
+      "cueCount": 146
+    },
+    {
+      "lectureId": "13545542",
+      "title": "Overview of Image Processing Techniques",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13545542.json",
+      "sha256": "e9aa74043ab5467977fb9fd2e7227694e58702b70f91c51f619463442501c083",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "13564042",
+      "title": "Coding : Image Binarization",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13564042.json",
+      "sha256": "db0d98a3d916d611d7701b2ab695d32bcb4fdfeeaa07108fe858c9300909888a",
+      "cueCount": 216
+    },
+    {
+      "lectureId": "13545708",
+      "title": "Getting familiar with some commonly used terms",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13545708.json",
+      "sha256": "85e8c8ed989d164f7729afb92060758fd9b71ec3d8d524ae99396dcd437ac3ae",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "13546194",
+      "title": "Overview of Image Processing Applications in Computer Vision",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/13546194.json",
+      "sha256": "d6d196917546f556536526052ab4c44b36f9c0e621869901f074cc6ddfc2f953",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "13547812",
+      "title": "Effects of Addition and Subtraction on Images",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/13547812.json",
+      "sha256": "8da9454b379440a320685d0fb9fab889b570e6e1b67b4e1e0392fa2ea5bad778",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "13564056",
+      "title": "Coding : Increasing Image Brigthness",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/13564056.json",
+      "sha256": "9212dff169289b4dd391a8e1826f59fadf6cb6675b75638d73f9522b21a67d5d",
+      "cueCount": 199
+    },
+    {
+      "lectureId": "13564060",
+      "title": "Coding : Reducing Image Brightness",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/13564060.json",
+      "sha256": "5228212d911c6ee50418b7926ad213d9a65b94f00f3bc2c71ffce949e52fb284",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "13548098",
+      "title": "Introduction to Image Histogram",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13548098.json",
+      "sha256": "e238b149c682c33ad6d8056b541f5af142f1e5f91a24494016470ab40df61809",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "13548324",
+      "title": "Understanding Histogram Equalization",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13548324.json",
+      "sha256": "5e1c060119f159652c4c05ff444932b6caa0d8db5beefc2f9d14c5be77b60153",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "13652838",
+      "title": "GNU Plot Setup Notice",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "13652830",
+      "title": "Downloading GNU Plot",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13652830.json",
+      "sha256": "af251b61b14b4010e497d2340b003384eeda779f0ac71c78219841bd28b6f789",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "13581078",
+      "title": "Setting Up GNU Plot",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13581078.json",
+      "sha256": "93f9b2f736a7c1083458cf8ea1d850be2315f3555e8b3c498b12fc365ff75a55",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "13581084",
+      "title": "Overview of GNU Plot",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13581084.json",
+      "sha256": "9671d518e0157046be29e15b7e1730d0bed07d04aaa66c498cfe7decbd30d169",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "13653476",
+      "title": "Plotting Multiple Signals",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13653476.json",
+      "sha256": "9531e3ef3fa8c2d9e7875ec287ba6782e6633593a5b87ca3d5ff591fa75935d8",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "13580906",
+      "title": "Coding : Computing the Histogram of an Image",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13580906.json",
+      "sha256": "51053a625864f77e32064432bf4f4d2ff17f90675a0aa25d06066b0a59c29dea",
+      "cueCount": 250
+    },
+    {
+      "lectureId": "13580912",
+      "title": "Coding : Equalizing an Image Histogram",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13580912.json",
+      "sha256": "439f6095754a94d78826b63ba118a04dc3ce50fc46a3e6fbdbd69f58b9b43925",
+      "cueCount": 170
+    },
+    {
+      "lectureId": "13580918",
+      "title": "Coding : Image Brightness Correction",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13580918.json",
+      "sha256": "095864aff1dd2908c3ea22c36ae50fd2a6c410c5a615ad37e70c3c3a9c1ad5b2",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "13548358",
+      "title": "Introduction to Adaptive Thresholding",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/13548358.json",
+      "sha256": "b586e6ac8e0fa18a9d5745ef29c76c585bfeff8b0e03acfdd7d47750788afed7",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "13558480",
+      "title": "Introduction to Geometric Operations",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/13558480.json",
+      "sha256": "1735b25d8595de1ed8f4a2c7019f5fc78942845a6c22867cedb8bf9426cd19a7",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "13558882",
+      "title": "Mapping and Affine Transformation",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/13558882.json",
+      "sha256": "bc1ed8812925b12f3296ec4d1744d3f581ae7ade1dee2f256047b9b3abbe6f0e",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "13573924",
+      "title": "Coding : Rotating Images",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/13573924.json",
+      "sha256": "b5093a1ea66d7e092f4f694e80273847694b866db8908a414ef80fb10b07ea05",
+      "cueCount": 212
+    },
+    {
+      "lectureId": "13559354",
+      "title": "Introduction to Gray Level Transformation",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13559354.json",
+      "sha256": "2d2f07bf28249cd6a019ab0cf2cf87ea9f19da7d95b45f5ea59a996e3727f461",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "13564072",
+      "title": "Coding : Experimenting with the Negative Transformation",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/13564072.json",
+      "sha256": "4f8c1647fc7000e5419cb042ddc772d60406189b1fadb90b9b4a1476b1af136c",
+      "cueCount": 261
+    },
+    {
+      "lectureId": "13558558",
+      "title": "Introduction to Image Enhancement",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13558558.json",
+      "sha256": "f0c7476ca7fb96ab285a38318b6bc90ddd2631817a2042236ee9028733b1201c",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "13558566",
+      "title": "The Filter Kernel",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13558566.json",
+      "sha256": "01efa0fa2385cdf6d00ec5b4a966fc8bf9ec4207448f68ed143490533875a641",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "13580942",
+      "title": "Coding : Blurring an Image with a Filter Kernel",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13580942.json",
+      "sha256": "4369561f13b35525a7c639284e164c1428fdb3f074d08b61193347a6f8ac29fe",
+      "cueCount": 179
+    },
+    {
+      "lectureId": "13573910",
+      "title": "Coding : Creating a Sepia filter",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/13573910.json",
+      "sha256": "09eb4254ec5ddf7a343656fd2b4e22e8562027dccffac678127128428f950888",
+      "cueCount": 212
+    },
+    {
+      "lectureId": "13559396",
+      "title": "Introduction to Neighborhood Processing",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13559396.json",
+      "sha256": "2fb28a25066dc5fbeda44e018dc288995ce01209159a2a0139f11ff74e2c718e",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "13559730",
+      "title": "Convolution And Correlation",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13559730.json",
+      "sha256": "ab487e51b6b02c735b4f6cfffe4d042e9815db1e8072a0fd2af65c051efeaa86",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "13559782",
+      "title": "Introduction to 2-D Convolution and Correlation",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13559782.json",
+      "sha256": "0a731e09a97a016ebddc65cf17831011f930991dd417f844ff7f79dd66fc2fb9",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "13580926",
+      "title": "Coding : Developing the 2-D Discrete Convolution Algorithm",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/13580926.json",
+      "sha256": "4d7bd0118e156011c2b5e4f603205ac565d5b56296dac8f92c248eaea7dacade",
+      "cueCount": 252
+    },
+    {
+      "lectureId": "13580998",
+      "title": "Coding : Detecting Lines with a Line Detector Mask",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13580998.json",
+      "sha256": "4007e41957e8a069fb36997b8265beb8b0d8fdea9ca59cf681fb335cd0fb4721",
+      "cueCount": 172
+    },
+    {
+      "lectureId": "13581094",
+      "title": "Understanding the Concept of Operators",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13581094.json",
+      "sha256": "0c70931990985457a46748a46793186bdcf35b085792e5dffc8d35af4fc9b32f",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "13581006",
+      "title": "Coding : Detecting Edges with the Prewitt Mask",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13581006.json",
+      "sha256": "ddebfd01057d74780120365ab509fcc3c686d6aea834cb393ea17e1e6d634911",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "13581044",
+      "title": "Coding : Detecting Edges with the Sobel Mask",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13581044.json",
+      "sha256": "45805ec5e414953c80d37eb952e7c5b9296007dbf814dd4e33731d82cf791b26",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "13581050",
+      "title": "Coding : Detecting Edges with the Robinson Mask",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13581050.json",
+      "sha256": "3037f799f223a87855f323cea927199889b4e95d171b0f481d6a604745c5e488",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "13581052",
+      "title": "Coding : Detecting Edges with the Kirsch Mask",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13581052.json",
+      "sha256": "e520cb19838bd7bf59927e7a337fd4164c7a01a58c2ddf4c435babb1e30a73f6",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "13581058",
+      "title": "Coding : Detecting Edges with the Laplacian Mask",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13581058.json",
+      "sha256": "98394cac0a608dafed1f40078b3189caab67d1c31511c072f1c71990ff83ebe8",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "13602652",
+      "title": "Coding : Detecting Edges with the Robert's Mask",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/13602652.json",
+      "sha256": "35154fd9375691c6bb1200084ed2d6d0a374207a739d358eb474dc1ff2af8db2",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "13560142",
+      "title": "Introduction of Low-pass Filters",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13560142.json",
+      "sha256": "32b63103747b2ac6bbadc62f008b91524bbce26a1c7e59ee6d06e8ed0c280e05",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "13602340",
+      "title": "Coding : Adding Salt and Pepper Noise to an Image",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13602340.json",
+      "sha256": "36eea6339ddbd5a2044d30ef3c892020b5019e0affb6f826da8b4363d74dffe6",
+      "cueCount": 134
+    },
+    {
+      "lectureId": "13602732",
+      "title": "Coding  : Performing  High-pass Spatial Filtering",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13602732.json",
+      "sha256": "6cf87f389a6c40bd1491e29f950e7b8065ae898f29a75b331e0d606daa5547e0",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "13581108",
+      "title": "Coding : Generating Gaussian Noise from an Image",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13581108.json",
+      "sha256": "160b161d740ba8c135c00bd2eae07eaec52b6e5ee8f06b0c99ccbbe5f881fb5e",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "13580960",
+      "title": "Coding : Developing the Maximum Filter Algorithm",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13580960.json",
+      "sha256": "bcd7c0bced1aa75502a8564efbacad6bb9ae401e58a88b3be66af4e7486846fb",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "13580964",
+      "title": "Coding : Developing the Median Filter Algorithm",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13580964.json",
+      "sha256": "5bc2f6a39606bd830403ed0d81fa0ddfe4413ded91567e51d66a352115c52154",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "13580968",
+      "title": "Coding : Developing the Minimum Filter Algorithm",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/13580968.json",
+      "sha256": "c6269c42894bbeba4c5e55c0822534a5b0acd7337009a66d448f2c279617a345",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "13546362",
+      "title": "Understanding how images are formed",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/13546362.json",
+      "sha256": "a875acb497680a053fbdcfd9dbeef49de06b5433951913e20beb8d1b7ac1be62",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "13546672",
+      "title": "Understanding the mathematics of image formation",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/13546672.json",
+      "sha256": "8e72037bbf2a39714267f86a87c95d1b784585a4b19d2a54e92fa08ec03bc44b",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "13652794",
+      "title": "Closing Remarks",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/13652794.json",
+      "sha256": "44ca560bf0110c5af11b7a4ae284639564e926aad69fcb8302194ca697cfa4d8",
+      "cueCount": 5
+    }
+  ]
+}

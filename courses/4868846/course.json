@@ -1,0 +1,937 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:4868846:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "4868846",
+    "slug": "creating-a-c-compiler-from-scratch-module-1",
+    "title": "Developing a C Compiler From Scratch - Module 1",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 102,
+    "articles": 0,
+    "cues": 10496
+  },
+  "lectures": [
+    {
+      "lectureId": "33832084",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/33832084.json",
+      "sha256": "6e07d64ff3406934ab72205326ec330e34fb29ef03944c5457a47c22eb67ae96",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "33832086",
+      "title": "Overview Of The Course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/33832086.json",
+      "sha256": "8cdeb6739a39f71ffef48b4fbbd4441d0f0d196fa8151900730918cd32cfaa4d",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "33832102",
+      "title": "Installation And Setup",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/33832102.json",
+      "sha256": "4b68344c19c13936981621fd1026d91a414c58183c456ef31142a7180b157603",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "33832110",
+      "title": "Preparing our project",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/33832110.json",
+      "sha256": "b6f6c14278ffa1f3c46f127affa19fec85b879c0ea29cf8942ed3d42146077c3",
+      "cueCount": 340
+    },
+    {
+      "lectureId": "33833014",
+      "title": "What is Lexical Analysis",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33833014.json",
+      "sha256": "eb5cabc475b93d25b110260aeeef3dfbc73c25ecede9170d23d1bc69381c39fe",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "33833018",
+      "title": "Creating our token structures",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33833018.json",
+      "sha256": "0b3779dd57ada13b4e6dd0552ac166c0cf004e2d271027c82f085de4fc5be2f4",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "33833272",
+      "title": "Preparing Our Lexer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33833272.json",
+      "sha256": "0bd11de434bfe29a1e20c138d4f5dde8c56347d421f335c6c38cb3f2a7ea2a5b",
+      "cueCount": 245
+    },
+    {
+      "lectureId": "33833280",
+      "title": "Creating a number token",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33833280.json",
+      "sha256": "17b3ca4139f0d1a03185554fbd1b3e2ca3091653536bcce4d39c2a75e51da2fc",
+      "cueCount": 345
+    },
+    {
+      "lectureId": "33834028",
+      "title": "Creating a string token",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33834028.json",
+      "sha256": "4586b327f22783fe864b828406d52911acacba947f3737742eae796b2057a461",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "33834358",
+      "title": "Creating a operator token",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33834358.json",
+      "sha256": "10b759a62f23da9a33efc1e24ee838400b1657492235e173697360f4216c3dd2",
+      "cueCount": 350
+    },
+    {
+      "lectureId": "33834364",
+      "title": "Creating a symbol token",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33834364.json",
+      "sha256": "fb7776ce22ff81360501327d015d00b9a086ebacb9733c0f9b62b58c1ba29210",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "33848962",
+      "title": "Creating a identifier token",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33848962.json",
+      "sha256": "cfca95faf801409325ce028ed84d839fc605d02d130c471999cac01b0fd9d970",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "33848974",
+      "title": "Creating a keyword token",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33848974.json",
+      "sha256": "b63365167295a9a7d73202015a3b7c80a81c1173feef656b02daefee5c963817",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "33848976",
+      "title": "Creating a new line token",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33848976.json",
+      "sha256": "024e2664fc7a0d36095e8aa907d189295ece50cf60124171c41ed40fd8164be4",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "33849026",
+      "title": "Creating a comment token",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33849026.json",
+      "sha256": "407f7727d58fb39a13f6fd6e7ab1d0f88c450e653e2ef931d4b9b6f3eb96210e",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "33849206",
+      "title": "Handling quotes in the Lexer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33849206.json",
+      "sha256": "df94ddbe9a600259deaff34c21122a4936a589a13c3db1599a456767154bfc0a",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "33849378",
+      "title": "Implementing Hexadecimal Numbers",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33849378.json",
+      "sha256": "481de3fae0d9f0346de8320575ed1656ddfd9fb4a5994234641dddaa952f50d2",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "33849392",
+      "title": "Implementing Binary Numbers",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33849392.json",
+      "sha256": "46d621afd03689fc76a88e7f7efd2d4952eec3ee3370babb67df5f9856673a16",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "33849502",
+      "title": "Dealing with the parentheses buffer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33849502.json",
+      "sha256": "85d83dd548fcfd419dc71bf1b6f3e17e191b7933b664e923c933af28087964e2",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "33849938",
+      "title": "Creating tokens outside of the input file",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33849938.json",
+      "sha256": "984197faea25a139065993aca8381ec9cdf6105d9b1ecc29d54205a9a005c6c3",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "33849940",
+      "title": "Creating number types",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33849940.json",
+      "sha256": "7c7d1c12c776de5d0c5bcf4b6ba7100b63010ab79b97946fc3ddae86c09f9467",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "33849944",
+      "title": "Finalizing the lexer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/33849944.json",
+      "sha256": "41d898a40311f29c63814db5988f9cbcbf06d9cbff6ff964c9bbcc85c6b4eae0",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "33850496",
+      "title": "What is parsing?",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33850496.json",
+      "sha256": "c2b52581e80159591f4acaa34a57d6f85f7b17dd6bc8447241f44578cc2f10d3",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "33850504",
+      "title": "Creating our parser structures",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33850504.json",
+      "sha256": "27124052333b2688c2e1c5ba27fd8a88c80fe3077130d9fb9b1c449b07414fc3",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "33850506",
+      "title": "Writing our parser template",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33850506.json",
+      "sha256": "f6deb9eb74017122acccb4bffbfd701cff871587815c0475580a1043c645ca43",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "33851234",
+      "title": "Creating our node file",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33851234.json",
+      "sha256": "520e9cff3716a7bd9f2e5d6f8fc68a76ca941fe6db0fca9993b5bcddab9774ac",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "33851244",
+      "title": "Creating Our First Node",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33851244.json",
+      "sha256": "6793b2f763e8945616d59998145cec84b8090d53cd700904f3db8251c9397e86",
+      "cueCount": 161
+    },
+    {
+      "lectureId": "33851248",
+      "title": "Creating an expression node",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33851248.json",
+      "sha256": "e855f73eaaddc3ef3c058c37bc01367691d1b6bb423d4c9f9a01f5118482cf54",
+      "cueCount": 277
+    },
+    {
+      "lectureId": "33860024",
+      "title": "Dealing with precedence in expressions - Part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33860024.json",
+      "sha256": "ebb04dc3d552978d5e5cc2f9bdc6e088a711fe884f1ff78dbc64c75c9aa779b8",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "33860224",
+      "title": "Dealing with precedence in expressions - Part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33860224.json",
+      "sha256": "c6ff67b034346a8c3786ab1e3388e59253d97909d30beb7013d68c4b2e558b3b",
+      "cueCount": 258
+    },
+    {
+      "lectureId": "33860662",
+      "title": "Dealing with precedence in expressions - Part 3",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33860662.json",
+      "sha256": "6532efe1e7abcb7bdbcd156665000e0a608fd2f8805e85c17a9caf3d61a89d11",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "33861372",
+      "title": "Creating an identifier node",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33861372.json",
+      "sha256": "6193f788d7c18190620c9eb6692b4a32674d796499a32cd0c20f243e683e5918",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "33861508",
+      "title": "Implementing datatypes and keywords  - Part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33861508.json",
+      "sha256": "120ed9d2ede89934c771dfd4110f856a96f3e8c692d341c274a999136e326efe",
+      "cueCount": 193
+    },
+    {
+      "lectureId": "33861514",
+      "title": "Implementing datatypes and keywords  - Part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33861514.json",
+      "sha256": "3403b4052598323dadb865177f5a29c07996fec397692cd52bc0843ecafe5264",
+      "cueCount": 216
+    },
+    {
+      "lectureId": "33861994",
+      "title": "Implementing datatypes and keywords  - Part 3",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33861994.json",
+      "sha256": "bf5db112d2551eeca9028c7c303a65e5c6f4632b10781b4f50eb5265af3b4c65",
+      "cueCount": 194
+    },
+    {
+      "lectureId": "33862256",
+      "title": "Implementing datatypes and keywords  - Part 4",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33862256.json",
+      "sha256": "d0576de6d967332bf714eb59a401cb1b3d9b98a993f70b1119cccf65cefced02",
+      "cueCount": 144
+    },
+    {
+      "lectureId": "33863540",
+      "title": "Understanding scopes",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33863540.json",
+      "sha256": "1905c5828ea61c1ce0f6b4f857b5edf8df14dbd73b383c76ce65eefd94a9bbcf",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "33863546",
+      "title": "Implementing the scopes",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33863546.json",
+      "sha256": "e0a6d6bf03184a1e76d2f1ca1bd9aaf17fe7a32011f4b964ccec7ecfb0d6c0ca",
+      "cueCount": 244
+    },
+    {
+      "lectureId": "33889134",
+      "title": "Understanding Symbol Resolution",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33889134.json",
+      "sha256": "21132a27679198acc2cfbb4c403cf2423b0208e2b3c26368f042efaa08d5b246",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "33889138",
+      "title": "Implementing The Symbol Resolver",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33889138.json",
+      "sha256": "12e04c946128a3502c3df5bae67ed6408a1171d2db76a6eab185d1ba6e2a72e2",
+      "cueCount": 212
+    },
+    {
+      "lectureId": "33889142",
+      "title": "Implementing datatypes and keywords - Part 5",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33889142.json",
+      "sha256": "ac7cd5d495c51f83d60483a080ccf6bc8605661d23eeed7ea44a15923e594a7f",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "33892356",
+      "title": "Implementing Variables Part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33892356.json",
+      "sha256": "e99318b2e5e7ac85b53dbc5247d6c0d6b2968ef1065ca65f0ebb69ad02265e15",
+      "cueCount": 202
+    },
+    {
+      "lectureId": "33899376",
+      "title": "Implementing Variables Part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33899376.json",
+      "sha256": "bb60af228abf19558ac06c08b55b54f7abfb60fcf254c3f696d80f27f1d647c3",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "33899378",
+      "title": "Implementing Variables Part 3",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33899378.json",
+      "sha256": "a40a503d2078b5d484a95611a6a039794b2feee7af2c93ca4a24691ffe68a3db",
+      "cueCount": 217
+    },
+    {
+      "lectureId": "33899824",
+      "title": "Understanding Array Declarations",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33899824.json",
+      "sha256": "357818ee9fa991f056928f2e0b4d5bef61e9fcb5db0c3c6cf6332b18d17b6b69",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "33900560",
+      "title": "Implementing the calculation of array sizes",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33900560.json",
+      "sha256": "6502d3e4843f0317ac510c3885c299fbedf9697dc8af689a5e63ccb9e81d4456",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "33900576",
+      "title": "Implementing Structures - Part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33900576.json",
+      "sha256": "b0b47c24a37c558c13c88ea0cfc82c666fc431d98ec9e4685e97d83413f6fddd",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "33900596",
+      "title": "Implementing Structures - Part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33900596.json",
+      "sha256": "e6961b08476fcbc48b3826fe8d03458d9d75984ccff7023cd718d8b488ba558e",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "33902684",
+      "title": "Implementing Body's - Part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33902684.json",
+      "sha256": "1692fca386e2ffb9193a3245e1615f06ad0ed70a832043fcb3b94bf13362cbce",
+      "cueCount": 212
+    },
+    {
+      "lectureId": "33902698",
+      "title": "What is padding and alignment",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33902698.json",
+      "sha256": "2f449367ae52c5351b12a3881b1131e2dd53ce1f82e2b1395f6987349e6220b3",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "33914416",
+      "title": "Implementing datatype size functions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914416.json",
+      "sha256": "98998c98238eeb78f023899e0021efbb2b67c47ca7f80c0cae98ef2d8a87c642",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "33914644",
+      "title": "Implementing variable size functions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914644.json",
+      "sha256": "44b80ce9b836e5965feb43004219bd1131691e92b62bf4a3140f84ddc7f38b23",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "33914648",
+      "title": "Implementing Alignment And Padding Functions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914648.json",
+      "sha256": "0e3874b0a66b44d115e1c510949b5fa70df8702c3e0ab10b0cb2d5a154b2edfb",
+      "cueCount": 185
+    },
+    {
+      "lectureId": "33914652",
+      "title": "Implementing Body's - Part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914652.json",
+      "sha256": "1e3859476ab94e7b029abe09d72a86af1179f43ac9c58c199d00f63a8b4b2373",
+      "cueCount": 156
+    },
+    {
+      "lectureId": "33914656",
+      "title": "Implementing Body's - Part 3",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914656.json",
+      "sha256": "698efaba40ba8eb97c98ce84b979a1a19cd9e6e1b0211a4ed45415c0f33b3274",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "33914662",
+      "title": "Scope offsets explained",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914662.json",
+      "sha256": "29183aeb14c1a60db069bf9f88649db91cdf2911363424e50f0f7f11bb367c9e",
+      "cueCount": 151
+    },
+    {
+      "lectureId": "33914664",
+      "title": "Implementing parser scope entities and functionalities",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914664.json",
+      "sha256": "f4bababf9ebae11a09c756af89a18d73499b6b891712f90d6ad7430460ab9fa8",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "33914666",
+      "title": "Implementing the variable node scope offsets - Part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914666.json",
+      "sha256": "c241b963adcf91a4d2b1643bd1e016efcccdccaf9ae38898f87da51a3ff9b9a3",
+      "cueCount": 214
+    },
+    {
+      "lectureId": "33914668",
+      "title": "Implementing the variable node scope offsets - Part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33914668.json",
+      "sha256": "75486e74de6240bfe3409bcbad75b69bbb36350a753fa796b16da613b4f67ae1",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "33918080",
+      "title": "Implementing the variable node scope offsets - Part 3",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33918080.json",
+      "sha256": "1105ed502f4b9189df087f56c57d44c97e14d2129839ddf33104a0cb4958a025",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "33918088",
+      "title": "Pushing variables to the scope",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33918088.json",
+      "sha256": "d60c4b9612eb2e1caecd939caf797db908147dfdbf05ec53fd6a5d5b059327c7",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "33918298",
+      "title": "Implementing Body's - Part 4",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33918298.json",
+      "sha256": "79ce8e3d81b3f65fbb1831ae3c384361a3bc61bc5a455767484e34ac6039c1b4",
+      "cueCount": 184
+    },
+    {
+      "lectureId": "33918314",
+      "title": "Implementing Body's - Part 5",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33918314.json",
+      "sha256": "85e8748a863d3f02d284c7543e7de51cff4404ab8d5ce26cccec7fac18ef3a62",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "33918764",
+      "title": "Implementing Structures - Part 3",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33918764.json",
+      "sha256": "13b6d94890af9da5a9d4f93c048c7137a1cd0dcb8305a21401f67618f7ccd779",
+      "cueCount": 210
+    },
+    {
+      "lectureId": "33918766",
+      "title": "Implementing Structures - Part 4",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33918766.json",
+      "sha256": "12e540be91e5504b72f16f008f5fdcc75b7d7f422911b7a5e7a5fe47bdfbdfaa",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "33918774",
+      "title": "Initializing our symbol resolver",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33918774.json",
+      "sha256": "3f1a9e6aec473bb1ac7cf78bf9270f5af60a1614e6db600caeef13692335ddb2",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "33918820",
+      "title": "Testing our structure functionality",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33918820.json",
+      "sha256": "f46a89a6b8ea40505ec27e32a0264c99e95400961ff9a945cc260dc0b327fe46",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "33919164",
+      "title": "Error checking our structures",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33919164.json",
+      "sha256": "a6cd4a6fc8d73ce30d834b1edfff6c0f4b41602d1523d588c5bb6c70bd3dfdba",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "33919600",
+      "title": "Project Cleanup",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33919600.json",
+      "sha256": "26249cdcacccd9005a287bc3a6548610f348e379af87ca9481c304ee1cd8669c",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "33919614",
+      "title": "Understanding Functions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33919614.json",
+      "sha256": "5c04cafb0e0dcda7e63b987454ecdd3d870c51827e129ec8d78604f9ec90acc1",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "33919638",
+      "title": "Implementing the function structures",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33919638.json",
+      "sha256": "c6688e0b7b0cb39d3d4a8179d21aaf755c1853b54acdb4af7b91a2f58f47192f",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "33919900",
+      "title": "Parsing Functions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33919900.json",
+      "sha256": "3484f86a3989a802e23923efef83686463398b7efd7e77488c53e764b833e21d",
+      "cueCount": 279
+    },
+    {
+      "lectureId": "33919968",
+      "title": "Parsing function arguments",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33919968.json",
+      "sha256": "5ce5c1a22e5d444fcb685e1652936e0230005fcc2fdf8b40864950ad867da92a",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "33920032",
+      "title": "Dealing with upward stacks",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33920032.json",
+      "sha256": "1bbe7584684508354ed40e8335759346fe011405eb3d15aec4d4e1b43e24b42b",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "33920098",
+      "title": "Changing the parsing of identifiers",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33920098.json",
+      "sha256": "3f7379619e5a35c64164023bd277ba03cedb38deed602463b672bdfa9457c090",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "33923408",
+      "title": "Res = 0 is missing",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33923408.json",
+      "sha256": "8a3d0f9c8786ba383ec5415ec61ff1365b3be2e6c6433b844ef2bc0d600ee471",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "33923414",
+      "title": "Implementing expression parentheses",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33923414.json",
+      "sha256": "50a1b36727d24f3464ebab538bf50ad2805e8f2fb8974b0b20e589e291e42564",
+      "cueCount": 169
+    },
+    {
+      "lectureId": "33923428",
+      "title": "Implementing IF statements",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33923428.json",
+      "sha256": "3e69a2e87268e7050566bb919e531ecbbf436f37507794321846e480f5038697",
+      "cueCount": 129
+    },
+    {
+      "lectureId": "33923438",
+      "title": "Implementing Else And Else If",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33923438.json",
+      "sha256": "265d40301fc8bc4431e4279d6354de677b1674f824c23d9c058b6df1e0655412",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "33931088",
+      "title": "Fixing some compiler warnings",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931088.json",
+      "sha256": "44f807cdf781e396ba6b01ce640ae5885351e364273e48912f754566ce514fc8",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "33931096",
+      "title": "Implementing the return statement",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931096.json",
+      "sha256": "30a26ce5207270d3956ab78b3162615f06ddf24ec5abcac0c609894242b4aab8",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "33931104",
+      "title": "Implementing for loops",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931104.json",
+      "sha256": "2bf70740ae3b4875ae7c0f12251155caf81f3bf31e84181d3543401f43e98f37",
+      "cueCount": 135
+    },
+    {
+      "lectureId": "33931302",
+      "title": "Implementing while loops",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931302.json",
+      "sha256": "273eaf81b759998a5c3c56a42548102fe85378e1176aa3ccc9c28f0d67ec2253",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "33931396",
+      "title": "Implementing Do While Loops",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931396.json",
+      "sha256": "e11611344ceb8f5d5245f156daa1c634a3196b30efb2f01c07e5af0277a2853d",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "33931486",
+      "title": "Implementing switch statements",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931486.json",
+      "sha256": "37aac2a3cc6c532f945c8cd968c1395c313999568c63785461adb3e750e77e73",
+      "cueCount": 170
+    },
+    {
+      "lectureId": "33931488",
+      "title": "Implementing continue and break",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931488.json",
+      "sha256": "901a6f727f15b3b09a96b6a73b378a0d9616912f1c9d9d0f82550f1f2754cca7",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "33931502",
+      "title": "Implementing labels",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931502.json",
+      "sha256": "dd1a220aa723429d20e54507f63a1496284f12dbf658d6f8dcecedc85295677f",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "33931630",
+      "title": "Implementing goto",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931630.json",
+      "sha256": "426c213ebfdffced63452eb8ab47f42f1bb047301aa1ffda4139334e71e0e805",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "33931882",
+      "title": "Implementing switch cases",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931882.json",
+      "sha256": "4649468a590fe698a675bef4bc662021e1c26d3fb6294775bfda8b58c58ab83c",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "33931886",
+      "title": "Implementing tenaries",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931886.json",
+      "sha256": "c1859feb3bc0cd0693c5418a6b313427d13b0b18a74c056521b72d0418ac4f26",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "33931890",
+      "title": "Implementing commas",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33931890.json",
+      "sha256": "b541e9edafbebc545d218a551ff7dd278fee36c8d711554e0bc46611605b4db2",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "33932124",
+      "title": "Implementing array brackets",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33932124.json",
+      "sha256": "de9ee4ba4209fcbbd522b12a9acca5ef1f81c9cabed9ad0644f8b662ec91aa00",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "33932134",
+      "title": "Implementing casts",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33932134.json",
+      "sha256": "01797286794b03bb6030785271bd760c17b59a28bf5a74e74950e473b7584c27",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "33932142",
+      "title": "Case indexes or our register case function",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33932142.json",
+      "sha256": "f7970e04ffe21d98d2546eebff3d0dd9ee8c977ba33b70b8f6f9bff73f415d1e",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "33932516",
+      "title": "Understanding Fixups",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33932516.json",
+      "sha256": "9a5e4f3430c60da2f8c668ebab874498d359c38f8623ff942c4f5738833c53c5",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "33932522",
+      "title": "Creating our fixup core functionality",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33932522.json",
+      "sha256": "11f7cd76e0b9fc0b152ad3b5d2a581d60cb66f685231e19329cdb528390dc4aa",
+      "cueCount": 150
+    },
+    {
+      "lectureId": "33934670",
+      "title": "Integrating our fixup functionality into the parser",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33934670.json",
+      "sha256": "e4f6c441bed3e29c0db9736b18d51e480d936f8a58f69df84a31f2f8849e168f",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "33934816",
+      "title": "Parsing forward declarations",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33934816.json",
+      "sha256": "e84502affd9182c6fb7a11ca2c225ba7b70c3b94975fd7bf42ccfd792667beb6",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "33934820",
+      "title": "Parsing unions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33934820.json",
+      "sha256": "33adb6e6d062af08f342e49e60a4cacaa7b75082f8668a00844db4342c322b36",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "33934824",
+      "title": "Adjusting the function stack size",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33934824.json",
+      "sha256": "3898598f14a0b7a5b6726a0ce9989219e1f15645ebc2de9d0d2b73b58a11c934",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "33934826",
+      "title": "Additional reordering of nodes",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33934826.json",
+      "sha256": "fd3fb80b7b8adc5a516051b33d07995904e083deaa5a374ca1cde374ccdd7f26",
+      "cueCount": 256
+    },
+    {
+      "lectureId": "33989752",
+      "title": "Bonus Lecture",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/33989752.json",
+      "sha256": "9c3c1bdeeb0eae2ba221e4645445d98125412c6606067d02f06a9570f22709f8",
+      "cueCount": 23
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "complete": true,
+  "courses": [
+    {
+      "courseId": "3559743",
+      "title": "Git with Visual Studio Code",
+      "videos": 17,
+      "translated": 17,
+      "articles": 1,
+      "cues": 723,
+      "durationSeconds": 3387.88,
+      "pending": []
+    },
+    {
+      "courseId": "2006382",
+      "title": "{ C } Digital Image Processing From Ground Up™",
+      "videos": 58,
+      "translated": 58,
+      "articles": 1,
+      "cues": 5115,
+      "durationSeconds": 30060.459999999995,
+      "pending": []
+    },
+    {
+      "courseId": "2665668",
+      "title": "{ C Language } Deep Learning From Ground Up™",
+      "videos": 51,
+      "translated": 51,
+      "articles": 0,
+      "cues": 4515,
+      "durationSeconds": 26728.649999999998,
+      "pending": []
+    },
+    {
+      "courseId": "1446232",
+      "title": "Digital Signal Processing  (DSP)  From Ground Up™ in  C",
+      "videos": 91,
+      "translated": 91,
+      "articles": 1,
+      "cues": 6254,
+      "durationSeconds": 28012.946000000007,
+      "pending": []
+    },
+    {
+      "courseId": "3811642",
+      "title": "Prep for the LPIC-1 Exam 101-500: Linux System Administrator",
+      "videos": 102,
+      "translated": 102,
+      "articles": 23,
+      "cues": 8130,
+      "durationSeconds": 43616.44700000001,
+      "pending": []
+    },
+    {
+      "courseId": "1363378",
+      "title": "Linux for Network Engineers: Practical Linux with GNS3",
+      "videos": 119,
+      "translated": 119,
+      "articles": 6,
+      "cues": 8870,
+      "durationSeconds": 46771.12,
+      "pending": []
+    },
+    {
+      "courseId": "4868846",
+      "title": "Developing a C Compiler From Scratch - Module 1",
+      "videos": 102,
+      "translated": 102,
+      "articles": 0,
+      "cues": 10496,
+      "durationSeconds": 51626.668999999994,
+      "pending": []
+    }
+  ],
+  "videos": 540,
+  "cues": 44103,
+  "translator": "Codex",
+  "translationApiUsed": false
+}

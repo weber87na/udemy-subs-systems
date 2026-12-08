@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:2665668:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "2665668",
+    "slug": "c-language-deep-learning-from-ground-uptm",
+    "title": "{ C Language } Deep Learning From Ground Up™",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 51,
+    "articles": 0,
+    "cues": 4515
+  },
+  "lectures": [
+    {
+      "lectureId": "17021976",
+      "title": "Introduction to Deep Learning",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/17021976.json",
+      "sha256": "3eaeaee963a45ad67296b79aeb6fb95b0238b8a059ffa8236b94655c9d13793f",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "17021984",
+      "title": "Setting up an Integrated Development Environment (IDE)",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/17021984.json",
+      "sha256": "cc8e6d800b2b2bc52cf8e3f5e5bd615bf60566c93b030ff323f3381c8420e969",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "17211046",
+      "title": "The Single Input Single Output Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17211046.json",
+      "sha256": "35433c6eb4653e7de14aa982fa02923d505f3d6f31f98a597c5d4f3b1bd733c2",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "17058300",
+      "title": "Coding :  Single Input Single Output  Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17058300.json",
+      "sha256": "8caece89433de089439cdcc2c4f92d9a42bba2d3ae440b06c60f672bc7e83b0b",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "17022012",
+      "title": "The Single Input Multiple Output Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022012.json",
+      "sha256": "307bc634d12b9364c3ccae92733725c3d2ce82fefbc6011e6bee0dd23bccf85a",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "17058308",
+      "title": "Coding :  Single Input Multiple Output Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17058308.json",
+      "sha256": "6c8a9404a66fc3892489810fd293715871a0261fcf2eae534fcdf86b34f32548",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "17022014",
+      "title": "The Multiple Input Single Output Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022014.json",
+      "sha256": "7baa05a16c3998f1bfb17708cfb2c36c9c7a78fbf2b57aa9363caab339adcaaf",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "17058312",
+      "title": "Coding :  Multiple Input Single Output Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17058312.json",
+      "sha256": "4ed08176106b0edef7c6e0b5373580395fefac9a97d6510bed76e2b61416c080",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "17022018",
+      "title": "The Multiple Input Multiple Output Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022018.json",
+      "sha256": "d698a3a683b20cf928a7016390b295ac0c3d05c33aacc97020e60b44f04e6c37",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "17058316",
+      "title": "Coding :  Multiple Input Multiple Output Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17058316.json",
+      "sha256": "fac1c75f16afb8ae3cb101be561a0f5efe21ea18ff45658a0ed8257ac92728bc",
+      "cueCount": 181
+    },
+    {
+      "lectureId": "17022022",
+      "title": "The Hidden Layer Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022022.json",
+      "sha256": "2283c4f9d578d9bb285de20a400390d12a4bd1ea27946893a89c43a44c88ab9f",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "17126108",
+      "title": "Coding : The Hidden Layer Neural Network",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17126108.json",
+      "sha256": "70f081e88dc6eee802a6f9a83989d0baa2ac7ff6d421af4e4060e4537d1e4422",
+      "cueCount": 171
+    },
+    {
+      "lectureId": "17022026",
+      "title": "Comparing and Finding Error",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022026.json",
+      "sha256": "10044c68273ce6ed0a8689d6444fd3952116f6b1c1ee99706508d96474b13d99",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "17126218",
+      "title": "Coding : Finding Error",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17126218.json",
+      "sha256": "2d0189d21fdc0ed06981577cdf670ba7a79f0d623de7f0237c500bd38952cd50",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "17022034",
+      "title": "Understanding data representation in Machine Learning",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022034.json",
+      "sha256": "d0851fe12b6f0038279e9fe64b18ea3df6a1b7bb273c35c02ed885c34bfb0350",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "17022036",
+      "title": "Understanding the \"Learning\"  in Machine Learning",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022036.json",
+      "sha256": "86b2f84d7bfc0cb05765ec8223663f592c660bc7f81eabcdb9ece4e6bd3eaf4a",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "17156530",
+      "title": "Coding :  Brute-force Learning",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17156530.json",
+      "sha256": "f78de44240d527b790a46c0ee4ab6686a8c522fbfe9fbb42e0cf0119b94b8cdf",
+      "cueCount": 167
+    },
+    {
+      "lectureId": "17022040",
+      "title": "Introduction to Gradient Descent",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022040.json",
+      "sha256": "3a6e0668e1202c83e5fe09f0269e03c3f61f5e942c753b33498fe0347b4d2068",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "17022044",
+      "title": "Functional Description of a Biological Neuron",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17022044.json",
+      "sha256": "f7e64dc67a398221f961ed190567084b40b80e5bd70d512c4141fc39efe3afb7",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "17022052",
+      "title": "Case Study :  Building a Neural Network to Predict Muscle Gain",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17022052.json",
+      "sha256": "add3634e6995f1c544f9b08d94119c5c7e06205c9595ebb5bc5e8fe8df384924",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "17156532",
+      "title": "Coding : Normalizing Datasets",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17156532.json",
+      "sha256": "e32b76f8c16c825b8b8c443589f74e35fae7b89f756f2df962d8570204974f84",
+      "cueCount": 162
+    },
+    {
+      "lectureId": "17156536",
+      "title": "Coding :  Random Initialization of Weights",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17156536.json",
+      "sha256": "0a135e73657f1ab2f3f2e75f2022187a7b52d42051f81ee7e2978c8debba98c1",
+      "cueCount": 152
+    },
+    {
+      "lectureId": "17022062",
+      "title": "Understanding Activation Functions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17022062.json",
+      "sha256": "cfdbaab456a4402edf77cb7c19f6aedc3b6215292453d389da80b31f0b65ff68",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "17156540",
+      "title": "Coding :  Forward Propagation",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17156540.json",
+      "sha256": "9a800ea2379310e96e1b32c20ccf6cfa6443a874e1b7109a08cd84beaebb419b",
+      "cueCount": 494
+    },
+    {
+      "lectureId": "17022056",
+      "title": "Basics of Calculus",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/17022056.json",
+      "sha256": "2a271bbfe1214b70fc961060b92eb1956f4e84506b2f4349ae63b9168efaeef1",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "17022072",
+      "title": "Case Study :  Building a Neural Network to Detect Cats",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/17022072.json",
+      "sha256": "ed5f613c916b6f4f9c51e64325a23e5b2d8879b27488672b26d2c9ae4250cc37",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "17022076",
+      "title": "Internals of a 2 layer Neural Network",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022076.json",
+      "sha256": "0179c8e8d0f24d47e6e0ab83ac3d9f8270fea117f73a745460bec457f31d5e3f",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "17022078",
+      "title": "Understanding Computational Graphs",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022078.json",
+      "sha256": "f4b7cc3100e99ff843af86b02c0fa519344cf6ad1f409e6950b69680620f66fd",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "17022080",
+      "title": "Updating Parameters Effectively",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022080.json",
+      "sha256": "9e5af36e9bd25ec9f71ab529b79713dccdff0016ce6949d3fda171030690407d",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "17022084",
+      "title": "Understanding the Importance of Vectorization",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022084.json",
+      "sha256": "1a6b2d63b0155224695ca60ae9cd08c8254952812152b0b84f7260b80c6dedf9",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "17022086",
+      "title": "Summary of Back-propagation and Forward-propagation",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022086.json",
+      "sha256": "ac1030dacef225821dc51b00b60fcb829b8d14e06b2c61e98e79e4f0c817663e",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "17022088",
+      "title": "Initializing Parameters Effectively",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022088.json",
+      "sha256": "7cf48fc85c34be9c183a7d13ba4d462c22f472ba940e0221ad99153124e65e97",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "17022092",
+      "title": "Understanding Layers and Units",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022092.json",
+      "sha256": "446f8a7e7a9d426af2a7a4f65e01bbebebdf2162c508062941430131f77b1e79",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "17022094",
+      "title": "Understanding the Shapes",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022094.json",
+      "sha256": "512f86f680fc5e677f05e4c010aebee5bba1da7a4b220b9dde88b41d28ddaec6",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "17022096",
+      "title": "Understanding Broadcasting in Programming",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/17022096.json",
+      "sha256": "045056ab844a9d54c99630e3edd7a8619e0b111c32d7679ed963eedab4d79ed5",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "17022102",
+      "title": "Overfitting and Underfitting",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/17022102.json",
+      "sha256": "c38b156070ca1c62e61fe098415ac7e11f56a242e5b46614c5238138774be8cd",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "19667180",
+      "title": "Coding : Defining our Neural Network Structure",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/19667180.json",
+      "sha256": "98afb1ee02b32ea4ecd6b1e6cdd2e46453048bfa7b571e4bd6c582d6e8145a8b",
+      "cueCount": 140
+    },
+    {
+      "lectureId": "19667184",
+      "title": "Coding : Defining our Data Object Structure",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/19667184.json",
+      "sha256": "341da7cd3da2ce774a7283775bd2bf5eb0e9c2783e0cb953fd1afb9cb3c0dcf2",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "19667232",
+      "title": "Coding :  Implementing  a Function to Read Data From a File",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/19667232.json",
+      "sha256": "e3d17e80d7761a72a33d967c08e3b46f62fda113ce486aebaeef806300630297",
+      "cueCount": 141
+    },
+    {
+      "lectureId": "19667236",
+      "title": "Coding : Implementing a Function to Parse our Data",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/19667236.json",
+      "sha256": "a418d90d7654dc8c5d0c234d779fcd7917a43962c51e0313ff8d3967e82269ec",
+      "cueCount": 212
+    },
+    {
+      "lectureId": "19667240",
+      "title": "Coding : Implementing more Utility Functions",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/19667240.json",
+      "sha256": "34ab482777469ca1a4e0904a8c763f02a5c9fb3a7647812463f86cb94db54345",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "19667252",
+      "title": "Coding : Implementing the Forward Propagation Function",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/19667252.json",
+      "sha256": "eeb471b574bc7f313a1c7bbaceb85634cfaa531b791612e7c5c7a28fe9b5d0af",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "19667254",
+      "title": "Coding : Implementing the Back Propagation Function",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/19667254.json",
+      "sha256": "69439d015cda2bc13f440c5f147dc5c3b0a6cfcce0dc7a5dd6fd8dab0fcd53c9",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "19667260",
+      "title": "Coding : Implementing the NNPredict Function",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/19667260.json",
+      "sha256": "fbdce427ab2a45311ca19a7f5ec9382c44822cb71134cdf204e3e6b25da0a970",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "19667256",
+      "title": "Coding : Implementing the NNBuild and NNTrain Functions",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/19667256.json",
+      "sha256": "634da6b516fb3183ea52ddf02d6677320f17d76bfcf99aafaa96aadf821af5f8",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "19667264",
+      "title": "Coding : Implementing the NNSaveModel and NNLoadModel Functions",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/19667264.json",
+      "sha256": "074c1660af83334b0a97a27a48f30d53d8e2526e2a6a5239583bd27e9e53e14f",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "19667268",
+      "title": "Coding : Implementing the NNPrint Function",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/19667268.json",
+      "sha256": "61ab21ae721581d900249241f44d6efde26b1a708b88682f93fa41d63833b9df",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "19667284",
+      "title": "Coding :  Training a Model to Predict Handwritten Digits",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/19667284.json",
+      "sha256": "b31d6374e76cc40bea4a371c9568d59f09b0bc0d0516e5921cebf8083221e5bd",
+      "cueCount": 418
+    },
+    {
+      "lectureId": "19667292",
+      "title": "Coding : Testing our Model",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/19667292.json",
+      "sha256": "a4dc1f91bfa92ef3fded5f0006937d8eb87b7d0d18e49a97498a384c44cfdfa9",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "19667296",
+      "title": "Coding : Running Inference with our Model",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/19667296.json",
+      "sha256": "3b9ff2b47b0f4e52ad6a5e6dada0d0f0575f448fa2225fae327d7c9ae04a1e2e",
+      "cueCount": 102
+    },
+    {
+      "lectureId": "17022104",
+      "title": "Closing Remarks",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/17022104.json",
+      "sha256": "f3c940e9c2d43b55c7e80b41a986bf04f33cb8fb4fb88bc188fe91efcf47913b",
+      "cueCount": 5
+    }
+  ]
+}

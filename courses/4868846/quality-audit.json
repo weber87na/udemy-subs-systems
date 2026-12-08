@@ -1,0 +1,34 @@
+{
+  "checked": 10496,
+  "flags": [
+    {
+      "lectureId": "33833272",
+      "cue": 49,
+      "reason": "Repeated translation",
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "lectureId": "33848962",
+      "cue": 5,
+      "reason": "Repeated translation",
+      "en": "This is an identifier.",
+      "zh": "這是一個識別字。"
+    },
+    {
+      "lectureId": "33861508",
+      "cue": 27,
+      "reason": "Long cue without Chinese",
+      "en": "char or as equal string in it or as equal string shot or as equals string float or as equal string double",
+      "zh": "char、int、short、float、double，"
+    },
+    {
+      "lectureId": "33902684",
+      "cue": 176,
+      "reason": "Long cue without Chinese",
+      "en": "struc node body node stroke vector body vec size tw variable size struct node largest align eligible",
+      "zh": "struct node *body_node、struct vector *body_vec、size_t *variable_size、struct node *largest_align_eligible_"
+    }
+  ],
+  "note": "Preserved existing publication audit; flags require interpretation with course review notes."
+}

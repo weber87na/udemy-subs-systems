@@ -1,0 +1,1075 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:3811642:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "3811642",
+    "slug": "prep-for-the-lpic-1-exam-101-500-linux-system-administrator",
+    "title": "Prep for the LPIC-1 Exam 101-500: Linux System Administrator",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 102,
+    "articles": 23,
+    "cues": 8130
+  },
+  "lectures": [
+    {
+      "lectureId": "24649074",
+      "title": "Intro to LPI LPIC-1 Exam 1 Course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/24649074.json",
+      "sha256": "9ac171ef6b5ab09893bf1c79d13b0d29c9f38b856234c846bafea5cdd0be511b",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "24772314",
+      "title": "Reaching the Command Line",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/24772314.json",
+      "sha256": "523d91ee2f13dae34d71c1659448453e29845596aa98c50e55974f48ad91163e",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "24772366",
+      "title": "Looking at Basic Command-line Commands",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/24772366.json",
+      "sha256": "5da32d8beff52bb3370f9dad9b5f732ea84d7a9dae56e98d2b584523ceeebfc3",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "24772440",
+      "title": "Understanding the Virtual Directory System",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/24772440.json",
+      "sha256": "490a763baf42a2014b849d5e98ad75ac6b695c408116ae37aa7083506d1593ec",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "24772518",
+      "title": "Moving around the Virtual Directory System",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/24772518.json",
+      "sha256": "fa265db5abe748a257e9aea3dbebdc073a0c6bf94644eedcc0b17e33fba4ce5f",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "24874430",
+      "title": "Section 1 Lab",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "25026088",
+      "title": "Exploring your System",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/25026088.json",
+      "sha256": "7a3729fb3c84e0db24bac1def1ba76bc0544f24e803b4756c44f68edf3bc2f36",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "25026208",
+      "title": "Understanding Command Structure and Types",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/25026208.json",
+      "sha256": "ce91bbe78f2c9e1e8fed66378281c92888c0fe401269def47806b7a9a703df83",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "25026288",
+      "title": "Getting help at the Command Line",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/25026288.json",
+      "sha256": "f83475c628aaff85c7408b62c2a3b6de00cb771793503d9a7820cabb79b30f5d",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "25026350",
+      "title": "Command-line History",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/25026350.json",
+      "sha256": "c732b697c318ee198eecc0ba3d8d0071711d6b97fbfb8365aaf295b3c98de454",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "26471438",
+      "title": "Section 2 Lab",
+      "section": 2,
+      "status": "article"
+    },
+    {
+      "lectureId": "25842428",
+      "title": "Displaying a Text File",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/25842428.json",
+      "sha256": "aa1cc0fa2ec13e65c2e5d0c8469bd3c3ef30a28338aaa7353b90af563da17e19",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "25026576",
+      "title": "Displaying a Text File a Page at a Time",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/25026576.json",
+      "sha256": "28f111bc8379ebde938a257371e84fbd9104afae128ba48e29bb8acd6b8b7efd",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "25026614",
+      "title": "Obtaining Text File Information",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/25026614.json",
+      "sha256": "fb7586e25532e8dc79fd51687b405059d7031ad763ca51b7a116138c955f9dff",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "25026674",
+      "title": "Obtaining a Text File Hash",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/25026674.json",
+      "sha256": "ab473ec2551c540ce27e5629b2870769d92c83a478b7e5dc7294d4d5a4894fab",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "26489146",
+      "title": "Section 3 Lab",
+      "section": 3,
+      "status": "article"
+    },
+    {
+      "lectureId": "25027566",
+      "title": "Manipulating Text File Output",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/25027566.json",
+      "sha256": "d02d8eac7d5250ac82150fb7463cd048444df31c7ab03bfc25fd8c9b4553f3b7",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "25027582",
+      "title": "More Manipulating Text File Output",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/25027582.json",
+      "sha256": "76ce5f7ae8ac24656efdd398238db722c6dba843a9543b83d7e58065b85acc7a",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "25027648",
+      "title": "Performing Simple Text Searches",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/25027648.json",
+      "sha256": "3af6ccdc4a612f6fec364019e03aabe7e8ebd0aaf9158570b4110afe4c9c04fd",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "26489160",
+      "title": "Section 4 Lab",
+      "section": 4,
+      "status": "article"
+    },
+    {
+      "lectureId": "25027786",
+      "title": "Redirecting Input",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/25027786.json",
+      "sha256": "4cf4bf66cca0e694b838e7a9518f8865528c81dd438979b7fae59c76f7a57ca8",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "25842450",
+      "title": "Redirecting Output",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/25842450.json",
+      "sha256": "81f5491b2b8117d40065408bf150a0084472d1d1b070d999e103e07c3c15b1dc",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "25027950",
+      "title": "Using Pipes for Chaining Redirection",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/25027950.json",
+      "sha256": "1a2b02326149864b080927cb06eeda34b0b7e9b7173392e74a81e9922c344029",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "25027972",
+      "title": "Redirecting Errors",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/25027972.json",
+      "sha256": "15c4981dc6c60218d62d794f485876ca2ee8feaeac0ededfacb7e206c730111d",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "25028022",
+      "title": "Building Commands",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/25028022.json",
+      "sha256": "2d29b0ea548a2a2b81dc13f9c6e9ac9d47ffc037b9d65b5c572264fbb03ef04c",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "26521770",
+      "title": "Section 5 Lab",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "25028110",
+      "title": "Conducting Advanced Text Searches with Simple Patterns",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/25028110.json",
+      "sha256": "c0a5cfd16c8b577a210eb83837d0866a9d9253b70d1406af14ab6a03260e18af",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "25028152",
+      "title": "Conducting Advanced Text Searches with Complex Patterns",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/25028152.json",
+      "sha256": "b9a5daae4d36127876ee1e8556b55150741d8a2c7ca726f1f14070bc36128bcf",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "25028192",
+      "title": "Conducting Searches with grep Variants",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/25028192.json",
+      "sha256": "c52bca50918b0ff1a60fef9e555c4e2f5eef507cedd4e62948419f1d1777ff36",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "25028234",
+      "title": "Conducting Searches with sed",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/25028234.json",
+      "sha256": "6efc2549e329fae404fe08c186853c0936077dbc1d3107dc450ecf153b35adf8",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "25028274",
+      "title": "Finding Files & File Information",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/25028274.json",
+      "sha256": "8c7a6995582295d5e52e4111ea74cd921749d2c716d72c34b251a0f77114c52d",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "25028314",
+      "title": "Finding Files using more Advanced Searches",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/25028314.json",
+      "sha256": "03a5c1433686bc2262df4e65dde23f82c05190cfa3ac08ec939e88d1613ee134",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "26566708",
+      "title": "Section 6 Lab",
+      "section": 6,
+      "status": "article"
+    },
+    {
+      "lectureId": "25028576",
+      "title": "Looking at File Information",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/25028576.json",
+      "sha256": "92adf7c211a820a340f57a4b177988aed765e1bedd832b0b027e9444be1bf9ff",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "25028608",
+      "title": "Creating and Removing Files",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/25028608.json",
+      "sha256": "78e14ae7796813bcd51a8bd8115589de8ced65075eabe680edb2f53ac730f764",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "25028684",
+      "title": "Copying and Moving Files",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/25028684.json",
+      "sha256": "bc5dc38403c4965ada804635ce1a5a16a298c0e8069674ddc661576c0deb3563",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "25028746",
+      "title": "Creating Directories and Looking at their Information",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/25028746.json",
+      "sha256": "5c3340670b7ffc1d56676e61359d3e973851b911b5f5a9913e124f3438242201",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "25028794",
+      "title": "Removing Directories",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/25028794.json",
+      "sha256": "2e59b383f37feede50028f4dcc8d998fe5061d9d0a6661d727cf312cc8dcb487",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "25028824",
+      "title": "Copying and Moving Whole Directories",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/25028824.json",
+      "sha256": "72918c0cb23784412c220afbe8c75392d2a0fbb8cc26f1c9a9218b5a958be577",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "26566726",
+      "title": "Section 7 Lab",
+      "section": 7,
+      "status": "article"
+    },
+    {
+      "lectureId": "25029012",
+      "title": "Compressing Files",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/25029012.json",
+      "sha256": "d355ad3a5efcca4237ed822c5eae2f4cad4b16f1f4cebe5ca164c02d0bf3337a",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "25029034",
+      "title": "Viewing Compressed Files",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/25029034.json",
+      "sha256": "2a36718a940523c5c0ff2612fd84bae7f6bd20be19036d7c32dff73b1e8aa8fd",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "25029066",
+      "title": "Backing up Files with tar",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/25029066.json",
+      "sha256": "7c594183d6e25e5d8188d2784d15d80d2cbde02c2d100335eff1f8e85d904af7",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "25029102",
+      "title": "Archiving Files with cpio",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/25029102.json",
+      "sha256": "61198118ebbb3c4a621664412a87f1a4fe599cfd07f8517632649fa4711957d3",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "25029200",
+      "title": "Duplicating Files with dd",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/25029200.json",
+      "sha256": "7b482943ca144e89b6b1269491eb9c4110bb831df134d023f1ee43ac2877b9b1",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "26566734",
+      "title": "Session 8 Lab",
+      "section": 8,
+      "status": "article"
+    },
+    {
+      "lectureId": "25029366",
+      "title": "Exploring Basic Text Editors on Linux",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/25029366.json",
+      "sha256": "3986875f6becc35323d8ff021dcd716b53006feb85048561835962165e24de07",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "25029426",
+      "title": "Exploring the Three Modes of vim/vi",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/25029426.json",
+      "sha256": "04ad7d7b87a2986f5aceb8ff611b98dddcb4d79f8666cd2afd12d6fb3198ee6a",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "25029466",
+      "title": "Moving around in vim/vi Command Mode",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/25029466.json",
+      "sha256": "a960b876437fb362f77960b50aadf8d027e13eb5de75094fa3df4e17c9b673b8",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "25029522",
+      "title": "Making Changes in vim/vi Command Mode",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/25029522.json",
+      "sha256": "3ba48db516bcd1b721e9cec8ffd8ad7987c1868450b60b00dd45b7b666f0a1e1",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "25029566",
+      "title": "Looking at a few vim/vi Tricks",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/25029566.json",
+      "sha256": "171a5e9210441401a400d498c69c400dc2051b3c7d42744ff063249f5f5c71eb",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "26583370",
+      "title": "Section 9 Lab",
+      "section": 9,
+      "status": "article"
+    },
+    {
+      "lectureId": "25029736",
+      "title": "Looking at File Permissions, Owners, and Group Membership",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/25029736.json",
+      "sha256": "2969eb07b08fd2a891d0735376b4e74d54f63b8113b80e3cd053bcc25fda1b0d",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "25029786",
+      "title": "Changing a File’s Ownership and/or Group Membership",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/25029786.json",
+      "sha256": "ced912e2767ff47a058c5f12fccc0d6da158084b5e1e1e0065dc33ec2972dce8",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "25029866",
+      "title": "Changing a File’s Permissions",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/25029866.json",
+      "sha256": "60f14d564c461a83225587c0ad0e9c546fca683bda8c745df3ccd2c64d0f6dfa",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "25029902",
+      "title": "Looking at Special Permissions",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/25029902.json",
+      "sha256": "e52dcd0a87a0f887e28398bbf42674c274e283fa48839b7c43980a70e4b506b6",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "25029924",
+      "title": "Modifying the Default Creation Mask",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/25029924.json",
+      "sha256": "52d0c69dd599c5b19e60b7049714b0029cd466897fca074ed5f3a20768e85433",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "25029948",
+      "title": "Creating Soft and Hard Links",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/25029948.json",
+      "sha256": "b581055fa6184b3c473ad0163705ce25dc50ba19cd16a8fb48c28838b91ace06",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "26583384",
+      "title": "Section 10 Lab",
+      "section": 10,
+      "status": "article"
+    },
+    {
+      "lectureId": "25287872",
+      "title": "Looking at Processes",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/25287872.json",
+      "sha256": "9c7164ab95dbc15818007709f7aa83b70d638a8a32f6ba001f68de698d7fcd0f",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "24649644",
+      "title": "Monitoring Processes & other System Information",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/24649644.json",
+      "sha256": "663372e131bad2699a40f259ba8cc035d84757b1072dc4d1e446c76ce1b3b3fb",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "24649690",
+      "title": "Running Jobs in the Foreground and Background",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/24649690.json",
+      "sha256": "03528b47a231821098f6f6693086000a90a6a37d86b9dc5e829f323381605699",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "24649712",
+      "title": "Sending Signals to Processes",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/24649712.json",
+      "sha256": "f270b92fd1875d75f7645e2073f63c54d9a10b026769e495814a0d085a7702b8",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "24649736",
+      "title": "Managing Process Priority",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/24649736.json",
+      "sha256": "0e69c7b2d851f1158277d8a534db253b833225ccaa243dfabadb3ea3b46e270f",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "26583388",
+      "title": "Section 11 Lab",
+      "section": 11,
+      "status": "article"
+    },
+    {
+      "lectureId": "24649814",
+      "title": "Understanding Environment Variables",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/24649814.json",
+      "sha256": "be19c8332b8781fa9f7189f0f6eedd24a03e47209387dd4fda5b1a51267b67d1",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "24774522",
+      "title": "Looking at a few more important Environment Variables",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/24774522.json",
+      "sha256": "2da5d28e08d711bf0fa93615f91e1bbf51dcc0d09ed6b087783b5940196b5646",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "24774778",
+      "title": "Understanding the PATH Environment Variables",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/24774778.json",
+      "sha256": "619fe5885b214b0ab7ea78895445969f06d675afe0a022a524f1b404860bee83",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "24774830",
+      "title": "Modifying an Environment Variable in your Current Shell",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/24774830.json",
+      "sha256": "977d707cbb0ca9439a2c16128d9a871e95304b5e018729dd948cbec91bd729df",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "24907482",
+      "title": "Modifying an Environment Variable to Survive in a Subshell",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/24907482.json",
+      "sha256": "c7700f212160402a5a6c0133599d10da020d272d4dd696b9327119e6d4024a69",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "26599896",
+      "title": "Section 12 Lab",
+      "section": 12,
+      "status": "article"
+    },
+    {
+      "lectureId": "25857400",
+      "title": "Understanding Mass Storage Device Terms",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/25857400.json",
+      "sha256": "9db9373d83dca6c4160dcf7042720dc75df47158f49357f79de0fab76c656820",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "24907902",
+      "title": "Understanding your Mass Storage Device Types",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/24907902.json",
+      "sha256": "d9bf7180fea651f596af7a0bbc1181b9f42dee0596c401e7ad4403514793e18c",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "25025790",
+      "title": "Exploring two Special Types of Storage",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/25025790.json",
+      "sha256": "139ec24ebaa8bcc2c99cb35c472a7d50121476b2ad5491ebc6fd90cb147a8c5d",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "25025844",
+      "title": "Looking at Mass Storage Device Information",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/25025844.json",
+      "sha256": "2bf5ff460ef2a0f43cc2e59da2a8e7d39fea13e7f49e13995ffbd0fb349a62d8",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "26599908",
+      "title": "Section 13 Lab",
+      "section": 13,
+      "status": "article"
+    },
+    {
+      "lectureId": "25025934",
+      "title": "Looking at Lowlevel Hardware Information",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/25025934.json",
+      "sha256": "ec55db5bc6356305f04576bf4fdcfe04c6c8fdbfb90a0b3246243e8ccd941f7b",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "25158974",
+      "title": "Looking at your Peripherals’ Information",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/25158974.json",
+      "sha256": "89025acab68f598940e2c0e55c97e3f667310e4c9351abb0ba86bac92e2e6e35",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "25159202",
+      "title": "Translating Between Linux and attached Hardware",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/25159202.json",
+      "sha256": "bacc2ba3df35321d93382cebe0db0913b970825da4b1994cbe8283898ff23b83",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "25159210",
+      "title": "Understanding Hotplug Peripherals",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/25159210.json",
+      "sha256": "5d10e756d0cbaeb276e46a5e31d5e774c613fece1554c10d50a86f92eb0a262a",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "26599916",
+      "title": "Section 14 Lab",
+      "section": 14,
+      "status": "article"
+    },
+    {
+      "lectureId": "25284528",
+      "title": "Creating Partitions",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/25284528.json",
+      "sha256": "9d958da01712772817aa6bd7fa76a997c135d25e052cd3a6d98099b52799f329",
+      "cueCount": 126
+    },
+    {
+      "lectureId": "25285186",
+      "title": "Making Filesystems",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/25285186.json",
+      "sha256": "493f1a7f5d251b3561a2f7c3a731863280f1e44085417c9c0b8213591481a03f",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "25285242",
+      "title": "Mounting Filesystems",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/25285242.json",
+      "sha256": "9665c1bb70bb47aec563d93ab307f1706299f2934645df963788ee37e164ce50",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "26618930",
+      "title": "Section 15 Lab",
+      "section": 15,
+      "status": "article"
+    },
+    {
+      "lectureId": "25285338",
+      "title": "Considering Mount Points",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/25285338.json",
+      "sha256": "dd5720f1466b9934b0449f845ca0c2842be81c0cc38498a1a0fe2eb3fd0b249a",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "25285350",
+      "title": "Taking a look at systemd Mount Units",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/25285350.json",
+      "sha256": "0c8a001bfe25c836abac6c43557f3f19bf770bb410b9ed869c98b8d62da43447",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "25285368",
+      "title": "Monitoring Filesystem Consumption",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/25285368.json",
+      "sha256": "a4da6a867d566daed3f576e199b040bf56bb5d0d58d28155ad1084372beb67a9",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "25552424",
+      "title": "Tuning your Filesystem",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/25552424.json",
+      "sha256": "1f3d3f8425fc7b959a3f3816ee693b574a2fe85c8cb3b215718a6fbf8830c498",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "25552468",
+      "title": "Verify and Repair your Filesystem",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/25552468.json",
+      "sha256": "be6e8a26993e527d9995024f5aa82c61ca57f17b939bd89000cbbb18287681a4",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "26618956",
+      "title": "Section 16 Lab",
+      "section": 16,
+      "status": "article"
+    },
+    {
+      "lectureId": "25552558",
+      "title": "Looking at Classic ways to Boot your System",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/25552558.json",
+      "sha256": "9f25071424bbdc3bff58c11603d124bbdd15cb73e3ffaea9c294284e8c293534",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "25659442",
+      "title": "Handling a GRUB Legacy Bootloader",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/25659442.json",
+      "sha256": "e4285c8d6878a6f990e675d5d0a08ddf0d04a8e976a1f81798ab5ee7c979680a",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "25659466",
+      "title": "Looking at Modern ways to Boot your System",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/25659466.json",
+      "sha256": "9e44f405d4476779a506819e276a43c1ad2b005614a79be428471c8846b3d2e0",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "25659516",
+      "title": "Handling a GRUB2 Bootloader",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/25659516.json",
+      "sha256": "eb48dad1908d97b50c4ff8e74080cacf6a7b4dd63313ef75b283c3131c9e2bea",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "26618972",
+      "title": "Section 17 Lab",
+      "section": 17,
+      "status": "article"
+    },
+    {
+      "lectureId": "25755932",
+      "title": "Interacting with the GRUB Legacy Bootloader Menu",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/25755932.json",
+      "sha256": "407672deb5d347236f0b686026da13bb90af84d1ab3453cac722f0b19d5ef25c",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "25756018",
+      "title": "Interacting with the GRUB2 Bootloader Menu",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/25756018.json",
+      "sha256": "c4920e9c7842cc28fb748096fb863d8431dd67a754dd121f29951601c3940dd2",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "25756072",
+      "title": "Passing Kernel Parameters",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/25756072.json",
+      "sha256": "c72cced45ba4fe07d78f829eec6abd86c6c837ecdcd4f91484b71638a9ed0bd2",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "25841016",
+      "title": "Investigating Boot Issues and Messages",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/25841016.json",
+      "sha256": "8b7a6061c005ad2f02475c65211dbc3f0daf944aa487514b7466abd8a70516fa",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "26682974",
+      "title": "Section 18 Lab",
+      "section": 18,
+      "status": "article"
+    },
+    {
+      "lectureId": "25841086",
+      "title": "Looking at the Classic Initialization Process",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/25841086.json",
+      "sha256": "2a639ad703ef158501e9cc8ed8af88f1c4339009bf64b46adef3aa7ad6dbe8e3",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "25841176",
+      "title": "Changing Runlevels in the Classic Initialization Process",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/25841176.json",
+      "sha256": "2d2ff4719c4d3b44e2f13fbb6b973bdd91d86dd93eb42455d6d709032c789ba0",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "26022014",
+      "title": "Looking at the Modern Initialization Process",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/26022014.json",
+      "sha256": "33d26003d2422bd739bd8633438899d43a1129a37cc2640f8b474101de0b9e0e",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "26022168",
+      "title": "Managing Services with the Modern Initialization Process",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/26022168.json",
+      "sha256": "4ed5c7db7ea7b444ce3fd45a24ed92f8f2e0d123545350415ed278174bdb7084",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "26022232",
+      "title": "Shutting Down Your System",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/26022232.json",
+      "sha256": "4427cde234cdb27446847d28d24306976b99790858f3361e6df714a7c281018c",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "26683010",
+      "title": "Section 19 Lab",
+      "section": 19,
+      "status": "article"
+    },
+    {
+      "lectureId": "26166794",
+      "title": "Understanding Package Management",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/26166794.json",
+      "sha256": "ec786f952e326cf4c1fdf1933224199351516a04e5cb9f5efe319fd5d46091a6",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "26166876",
+      "title": "Managing Debian packages with dpkg",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/26166876.json",
+      "sha256": "9db8c0c9b481bcc5c73c9049548136898cfdf2eb7b6a7ccd88cd7919170b40e5",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "26166946",
+      "title": "Managing Debian packages with apt-get and apt-cache",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/26166946.json",
+      "sha256": "b06c9f70edaf8f5c72639bee5ebbd9b8494e469707e1f4a764e3f3615f7ab7bd",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "26686142",
+      "title": "Section 20 Lab",
+      "section": 20,
+      "status": "article"
+    },
+    {
+      "lectureId": "26287606",
+      "title": "Managing Red Hat packages with rpm",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/26287606.json",
+      "sha256": "4e28cc187637580577d8621deabf9786a70d5717822409ffc479be9e64e687a2",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "26682802",
+      "title": "Managing Red Hat packages with yum",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/26682802.json",
+      "sha256": "9326c71dec886c81f97f5e8394b2703b7e24b971c01fccd7f815d19678094fba",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "26287702",
+      "title": "Managing Red Hat packages with zypper",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/26287702.json",
+      "sha256": "242501681f437520ca7fbcabd5738533db9e749740fdc5d3dd45d0df4162756c",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "26721588",
+      "title": "Section 21 Lab",
+      "section": 21,
+      "status": "article"
+    },
+    {
+      "lectureId": "26402098",
+      "title": "Understanding Libraries",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/26402098.json",
+      "sha256": "5d43d54b929db0a9fe26c71a404304b1d4abe75219f912ba0b55839819b0e3db",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "26402136",
+      "title": "Developing a New Library",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/26402136.json",
+      "sha256": "2afbce09e5e48989d50df12cf692388b01542aeec6a8f063b6aebe2cc72f4201",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "26402154",
+      "title": "Troubleshooting a Library Issue",
+      "section": 22,
+      "status": "complete",
+      "path": "lectures/26402154.json",
+      "sha256": "71e984859d35a98765110fc99f59d78e19408505dfdefc623b9d701f40f0699c",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "26721610",
+      "title": "Section 22 Lab",
+      "section": 22,
+      "status": "article"
+    },
+    {
+      "lectureId": "26451602",
+      "title": "Understanding Virtual Machines",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/26451602.json",
+      "sha256": "770a56679d134a0c6dcc639ed0bd6ebb11bb80dae9cab51959e80e92d32957c6",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "26451622",
+      "title": "Creating a Virtual Machine",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/26451622.json",
+      "sha256": "e8797d586b2e9fde090e8dee4580328aa17dd8ea6a92b999f601525cc1f1c3a7",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "26451676",
+      "title": "Considering Containers",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/26451676.json",
+      "sha256": "9920e6544655756024d00ffffdd455a973081d938e2a838b56c078731d4de6d1",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "26451748",
+      "title": "Exploring Infrastructure as a Service",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/26451748.json",
+      "sha256": "08479fd6b10960d39e5475a8ddd21fc67725c8aed0c671794e5754a4bf10d427",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "26721838",
+      "title": "Section 23 Lab",
+      "section": 23,
+      "status": "article"
+    },
+    {
+      "lectureId": "26647756",
+      "title": "Conclusion of LPIC-1 Exam 1 Course",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/26647756.json",
+      "sha256": "af31edc6bcc39887b858c1df5fe5aa21e6654d41ef2912af6229497324de0c5e",
+      "cueCount": 79
+    }
+  ]
+}

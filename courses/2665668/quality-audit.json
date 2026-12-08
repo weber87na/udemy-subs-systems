@@ -1,0 +1,62 @@
+{
+  "checked": 4515,
+  "flags": [
+    {
+      "lectureId": "19667184",
+      "cue": 55,
+      "reason": "Repeated translation",
+      "en": "Right.",
+      "zh": "好。"
+    },
+    {
+      "lectureId": "19667232",
+      "cue": 56,
+      "reason": "Repeated translation",
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "lectureId": "19667236",
+      "cue": 29,
+      "reason": "Repeated translation",
+      "en": "Right.",
+      "zh": "好。"
+    },
+    {
+      "lectureId": "19667284",
+      "cue": 13,
+      "reason": "Repeated translation",
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "lectureId": "19667284",
+      "cue": 107,
+      "reason": "Repeated translation",
+      "en": "Each will represent a number.",
+      "zh": "每一列代表一個數字。"
+    },
+    {
+      "lectureId": "19667284",
+      "cue": 260,
+      "reason": "Repeated translation",
+      "en": "Right.",
+      "zh": "好。"
+    },
+    {
+      "lectureId": "19667284",
+      "cue": 291,
+      "reason": "Repeated translation",
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "lectureId": "19667296",
+      "cue": 10,
+      "reason": "Repeated translation",
+      "en": "Yeah.",
+      "zh": "對。"
+    }
+  ],
+  "note": "Preserved existing publication audit; flags require interpretation with course review notes."
+}

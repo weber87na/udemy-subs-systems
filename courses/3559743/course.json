@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:3559743:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "3559743",
+    "slug": "git-with-visual-studio-code",
+    "title": "Git with Visual Studio Code",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 17,
+    "articles": 1,
+    "cues": 723
+  },
+  "lectures": [
+    {
+      "lectureId": "22712783",
+      "title": "Course Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/22712783.json",
+      "sha256": "af4f446208dc55021f8b99777cc186f019ef2c3b924a4e5c08c442470c975204",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "22684017",
+      "title": "Git installation",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/22684017.json",
+      "sha256": "ccc3020ecfbb9b87308adac75af6fc489b41776d69389fd4c8d32cc3675c4852",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "40886048",
+      "title": "Visual Studio Code installation",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/40886048.json",
+      "sha256": "7cc6bfc771de8accf57ce89093e40c9c70d7bfb4326d199f747e5093bc53bca9",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "40886052",
+      "title": "Section intro",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/40886052.json",
+      "sha256": "8e73c770a370f9af76d2addc929bffcac65ae2e94231094447c69c818ef7ef8e",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "22684019",
+      "title": "Basic Git commands",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/22684019.json",
+      "sha256": "e89c0c979c484eed5a10a92b8cea820f64359170bfdf70441e109becd7ac492f",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "22684021",
+      "title": "GitHub interface overview",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/22684021.json",
+      "sha256": "0994d944a04f62971af6cb85bd37407cacf0a472c23dd4b40586d25b7e51367b",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "22684025",
+      "title": "Git config and Git Remotes",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/22684025.json",
+      "sha256": "cccc377db532cad757f13ac12e0a9d28fcf7a586493abfe94fe92c268a7a73d5",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "22684031",
+      "title": "Github authentication",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/22684031.json",
+      "sha256": "b21b9d0dc632cc2f1128cda97cdb673025787c18e2b7d6451a18b2d0ebd11445",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "22684033",
+      "title": "Git Clone",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/22684033.json",
+      "sha256": "46b11af27715cfeef55ec304681087828b7c05b7d9290b57bf74a0f907533f68",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "40886150",
+      "title": "Section intro",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/40886150.json",
+      "sha256": "a86c4a7debf597a19e42389807f9e03940fa9614105af4f77c876251669a14dc",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "22684037",
+      "title": "Source control in VSCode",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/22684037.json",
+      "sha256": "1a8ff9d3da4bcfadcfef911c7cad34d82e3a30274ba945a94a8fba42463f0d0b",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "22684041",
+      "title": "Git ignore",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/22684041.json",
+      "sha256": "1ca77ebb5d3939526fa3e9d4730e7bcec22cd2e805335f427a675683262aa2d0",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "22684045",
+      "title": "Git Branches",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/22684045.json",
+      "sha256": "54678a8cdee5b835c76a71bfe3736a6cb8a2afc7a73002e5b58b868fa8ca7e88",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "40886268",
+      "title": "Solving commit conflicts",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/40886268.json",
+      "sha256": "131e69779e24a49ad0cd7922c2b1241dc2a75481a8c8cccb0ae9afa9667f9c7e",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "40886282",
+      "title": "The Git Lens extension",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/40886282.json",
+      "sha256": "5afabfafb3488ab085affc026db33a61ab8c00afba4c53f2ae18f5d816b933ef",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "40886294",
+      "title": "Working with markdown",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/40886294.json",
+      "sha256": "2f0e6c40b124ecb424f71382f86010c292d6e7e1d3aa5aff074fdd93ca0c2d7a",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "40886250",
+      "title": "Thank you!",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/40886250.json",
+      "sha256": "dfefeaa6f40a46eaf54c5007e3fb50574b783d034da9615cf8aa74c938d03b51",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "23841940",
+      "title": "Bonus",
+      "section": 4,
+      "status": "article"
+    }
+  ]
+}

@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1446232:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1446232",
+    "slug": "digital-signal-processing-dsp-from-ground-uptm-in-c",
+    "title": "Digital Signal Processing  (DSP)  From Ground Up™ in  C",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 91,
+    "articles": 1,
+    "cues": 6254
+  },
+  "lectures": [
+    {
+      "lectureId": "11218622",
+      "title": "Setting up an Integrated Development Environment (IDE)",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/11218622.json",
+      "sha256": "6050dc1e7e3685d008b45035b3f8ccdf6e9affbc7ee1129d782f77f623d2ede3",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "11218624",
+      "title": "Overview of CodeBlocks",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/11218624.json",
+      "sha256": "b8730956e009758497dc97686a304179b0aa190401a69c66f90552d333e1c51b",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "11218626",
+      "title": "Downloading gnuplot",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/11218626.json",
+      "sha256": "742d6de18ea4bc908599fe16b9a3147283852206b1a2508e048ead98ecdc7a54",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "11218628",
+      "title": "Installing gnuplot",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/11218628.json",
+      "sha256": "663a570c01593a310cc57334075280f0dc3184e539e6a511e0a71d457dff2644",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "11218630",
+      "title": "Overview of gnuplot",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/11218630.json",
+      "sha256": "dc9192ebb25c7f9b995f001828fc541b53c3eae5b2a3f2665ca77c056336f401",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "11218634",
+      "title": "Plotting signals with gnuplot",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/11218634.json",
+      "sha256": "82655b8dca7682dcd10ac34ff17f6eb4a66b5a00372bc5290f598f7bd668d776",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "11218636",
+      "title": "Plotting multiple signals in the same window",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/11218636.json",
+      "sha256": "62f69cd346a2e6cda0a33d946a87c35db11836715d52f20ce7f6c283484e7af5",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "11218652",
+      "title": "Signal Statistics and Noise",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/11218652.json",
+      "sha256": "56dbf2d40e3ea8bbfc707c60b91b628af8fdf958d03c8a5f776bbdc8780068f7",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "11218654",
+      "title": "Mean and Standard Deviation",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/11218654.json",
+      "sha256": "3d8f4eb7154ee88589c3187b6ca6355159fb3a11866c122ec06127e1149f4f3b",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "11218660",
+      "title": "Coding : Developing the Signal Mean algorithm",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/11218660.json",
+      "sha256": "29bc1585d6f75b88f1e19c20e875c960c48b5aa3fd0308287d560621c63ba7a5",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "11218662",
+      "title": "Coding : Computing the Signal Mean",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/11218662.json",
+      "sha256": "b1f6d7831dffbb3912b8e6b58f48fffd1c5be960c4d6fc87bdf687aece45f020",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "11218664",
+      "title": "Coding : Developing the Signal Variance algorithm",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/11218664.json",
+      "sha256": "9350355590b0d30a9abed210a8d34dc1eb227da19e681a5fd52f30b9c5d10d67",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "11218650",
+      "title": "Coding : Developing the Signal Standard Deviation algorithm",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/11218650.json",
+      "sha256": "7ddf44a97033d02f91b8e7185f2062a8a428986f9c7d12fc0de4cb37a5f694c1",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "11218672",
+      "title": "Nyquist Theorem ( Sampling Theorem )",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/11218672.json",
+      "sha256": "3f515d3758953f6ebd456cbc8568dd8012e6cbc8c4e48e67d8bb3f85add93096",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "11218676",
+      "title": "The Passive Low-Pass Filter",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/11218676.json",
+      "sha256": "e529284fb91d40902a60e9845eda421cddc611fe43ef880407e8c6a2d09e904b",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "11218684",
+      "title": "The Passive High-Pass Filter",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/11218684.json",
+      "sha256": "0d3fc5afed4d095960ee846ced2298580bb994a7215158286ff88ed1f51bb924",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "33500244",
+      "title": "The Active Filter",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/33500244.json",
+      "sha256": "c6dba24e9cedaeb8ec281a0e025841d2538ba11abbd07edd6a957ea321637ff8",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "11218690",
+      "title": "The Bessel, Chebyshev and Butterworth filters",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/11218690.json",
+      "sha256": "0ea2fa2aee5a14c9aa1345ecd436e8c3faa18611cdfd15d7365dbd04e272fb34",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "11903150",
+      "title": "Notice",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "11218704",
+      "title": "Introduction to Linear Systems",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/11218704.json",
+      "sha256": "ca7162f2e241e29fdff02e8f814f9cc9b0b8f020633a59ace43236e5bee71af9",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "11218710",
+      "title": "Understanding Superposition",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/11218710.json",
+      "sha256": "f1e363a7072c4f1a332a3ff83e3b660f31b8559c2a150c9bff404a9e982a7fa9",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "11218718",
+      "title": "Impulse and Step Decomposition",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/11218718.json",
+      "sha256": "d46e7bde4a71fcb1ec883d6b3ab2caf8e805a897fa4af210b2fee02fbe468d56",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "11218724",
+      "title": "Introduction to Convolution",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218724.json",
+      "sha256": "c44cdf40949bc5d6e8fb4d3619a3c05a8bea6ba9b07cc35da5ac56ee6b318c3d",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "11218728",
+      "title": "The Convolution Operation",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218728.json",
+      "sha256": "786d549b6193bb1baebbb269a25968f2d14a04a0c06d36fb9a95e2d2b8572698",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "11218730",
+      "title": "Examinging the Output of Convolution",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218730.json",
+      "sha256": "00be076e6eb6466bd73d0cfcd4c29cd9bc15a444fe31f7820489d72551f7501e",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "11218734",
+      "title": "The Convolution Sum Equation",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218734.json",
+      "sha256": "262228c88852e760c6286bd2d2b0fd7b6a5b5c504872393ad4b1a35e0f9a0a3f",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "11218736",
+      "title": "A Closer look at the Delta function",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218736.json",
+      "sha256": "2964f444411ffba2d2b30a8d8fb95615ebf53c44cd404264ae3409c37626d037",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "11218746",
+      "title": "Coding : Developing the Convolution algorithm (Part I )",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218746.json",
+      "sha256": "f6369cbdf562374968d0b2ffb43465ce92c39579359e17182eca14819f0d9240",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "11218748",
+      "title": "Coding : Developing the Convolution algorithm (Part I I)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218748.json",
+      "sha256": "839e129c346a251e12e31f12bcdcc2b61343484678e9dc8c8ce7d53791e31ab4",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "11218752",
+      "title": "Coding : Developing the Convolution algorithm (Part III)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218752.json",
+      "sha256": "8b9a4babe3c4688e3677b74dcda88bad9bd7be310299dfabecfd1fe4113474b7",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "11218648",
+      "title": "Coding : Developing the Convolution algorithm (Part IV)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218648.json",
+      "sha256": "3cea45b61c0d3dc8903649d0e8d9d56e97f979f19288d9be12b410221d69830d",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "11218742",
+      "title": "The Running Sum and First Difference",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218742.json",
+      "sha256": "270d9c2ee8051039ead22d91bfa4e00fad0049ca37ff92942d5279fcf8bf1c72",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "11218646",
+      "title": "Coding : Developing the Running Sum algorithm",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/11218646.json",
+      "sha256": "9094e85540f7bbf23a28ba01cbf6da1478d8e1c8094295fcf165200ad1eedb11",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "11218756",
+      "title": "Introduction to Fourier Analysis",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218756.json",
+      "sha256": "5ef0f812e3b3384a4c57b62a5ad50f827d7828b153bf0ad4f124c42aa90e5877",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "11218758",
+      "title": "The DFT Engine",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218758.json",
+      "sha256": "48aff36b0093cfac4ba58a2864a6e475818521114de8dc0676fc8c7c65d29681",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "11218760",
+      "title": "Understanding Forward and Inverse DFT",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218760.json",
+      "sha256": "ce274a28374137270e69d6a278f5b7d19d203d54e3c9dce9a29ae21379e23bdc",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "11218786",
+      "title": "Code : Developing the DFT algorithm (Part I)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218786.json",
+      "sha256": "89f9d1e5315c2b7b11766d7734a8ff7955e591ee4b628b6b27b007173f59a83d",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "11218788",
+      "title": "Code : Developing the DFT algorithm (Part II)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218788.json",
+      "sha256": "c5ff02786be069a05390a5c1c738667cd1c095c922d5eb29d6475a878a9aa408",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "11218792",
+      "title": "Code : Developing the DFT algorithm (Part III)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218792.json",
+      "sha256": "89f73d6edeaee38348868b35831b0c555bc59519beb8c976cb5a3689efa9ad18",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "11218972",
+      "title": "Coding : Developing the Inverse DFT algorithm (Part I)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218972.json",
+      "sha256": "29bd48acd94629d03740a3b57d4d47f99aeda6e9974ba009fc7bd163cf7313a7",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "11218974",
+      "title": "Coding : Developing the Inverse DFT algorithm (Part II)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218974.json",
+      "sha256": "8f4a24d56314d21b4ae2b8ac72ccf7508df3c23d17fbe0df345060e0da45e4e1",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "11218978",
+      "title": "Coding : Developing the Inverse DFT algorithm (Part III)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218978.json",
+      "sha256": "823cccd49b46ee85f05c72b6cfab8d25e8fcbcc3e2e5da4b669975e6209a176d",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "11218996",
+      "title": "Coding : Computing the DFT and IDFT of an ECG signal (Part I)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218996.json",
+      "sha256": "0152cf6d0ccdf9b7220e1164480c0582e1186ff018e56a15f9d5c4d74327be74",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "11218998",
+      "title": "Coding : Computing the DFT and IDFT of an ECG signal (Part II)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218998.json",
+      "sha256": "066500495e5650b0c2e463685df08e21dee3fec2a30aca5cd985401fd0453555",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "11218798",
+      "title": "Coding : Identifying the frequencies present in the DFT plot",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218798.json",
+      "sha256": "a1ceb9366275ece8d3d9febaab02218051232e623137b6aa04a8b8a83c9f554f",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "11218770",
+      "title": "Symmetry between Time domain and frequency domain -Duality",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218770.json",
+      "sha256": "a926d1b5e483988c005730c3289bff729947a91f96822a3431993d312bc1fa83",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "11218774",
+      "title": "Polar Notation",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11218774.json",
+      "sha256": "8a97892705fbac0ae3ddc0ddcfad8e6dac89650a5bb1a569405bf01ff33aa466",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "11365394",
+      "title": "Coding :  Rectangular notation to the polar notation ( Part I)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11365394.json",
+      "sha256": "3565b0a7f7497d4ef5a2b2a0e40bab089825c7995e3bf700e57034aaa66cd996",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "11368212",
+      "title": "Coding :  Rectangular notation to the polar notation ( Part II)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/11368212.json",
+      "sha256": "23d3c55ad651a1b0f0b3c3b3a1d1182b92be6352b97aaff8ec3e254f76096993",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "11218822",
+      "title": "The Complex Number System",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/11218822.json",
+      "sha256": "e0dfba4cdf9d0e5e4b18704143c4b5c974c72aa0e53595fa731e973b643d2a95",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "11218828",
+      "title": "Polar Representation of Complex Numbers",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/11218828.json",
+      "sha256": "fe5d162c54dcb5d53ca28481ed96c34221b38b9e020710040743003b5c1ce380",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "11218838",
+      "title": "Euler's Relation",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/11218838.json",
+      "sha256": "0168a1ca956c9118cf2d8f5028803d4947e856354542ef5a1033baaba1f5cb04",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "11218840",
+      "title": "Representation of Sinusoids",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/11218840.json",
+      "sha256": "d2eacdf2a790000f08196ba7f166d2132b083932b43c1584525ca2e5b776e852",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "11218844",
+      "title": "Representing Systems",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/11218844.json",
+      "sha256": "e012f6eae2ebd62b4ff0674994ec71eb879d79bbc29595fefe8261201f0825ff",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "11218858",
+      "title": "Introduction to Complex Fourier Transform",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/11218858.json",
+      "sha256": "0be2b672bea5b975b477fa79c5d64a0a4565b9acc9aa5032d4e2b866d1dd2ac3",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "11218862",
+      "title": "Mathematical Equivalence",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/11218862.json",
+      "sha256": "a8cc7a561064bc3e37a3324180897505d343910b92962308c282fa224b9e95c0",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "11218866",
+      "title": "The Complex DFT Equation",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/11218866.json",
+      "sha256": "acd4e244c46920361ecd4e27c47137bed6c89f7d0ca8251c93061d8193da7cae",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "11218872",
+      "title": "Comparing Real DFT and Complex DFT",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/11218872.json",
+      "sha256": "fa279f461c08f26fcc6121add6e42812c9e0ee1d600be822f132c8d1092f34df",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "11368700",
+      "title": "Coding : Developing the Complex DFT equation (Part I)",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/11368700.json",
+      "sha256": "fdee4c81d37f2879fb60ecd15be2baa584d664a678cb98d2fef52b22aa8a6ceb",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "11368702",
+      "title": "Coding : Developing the Complex DFT equation (Part II )",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/11368702.json",
+      "sha256": "c5abdd9e4bad5b05ad6d6a8cab5ad8dbd63755d062a3480711fdff0ac6f18ecd",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "11218888",
+      "title": "An Overview of how FFT works.",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/11218888.json",
+      "sha256": "1fd208a1dce795803420f823dbe8fbf204d96eabdd672635c91d250524ea7121",
+      "cueCount": 170
+    },
+    {
+      "lectureId": "11218892",
+      "title": "Understanding the complexity of calculating DFT directly",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/11218892.json",
+      "sha256": "ee92a7b9f9ae4a267e0bf56a6d860cbc1269acada48b5571e1d34e537fa29cec",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "11218894",
+      "title": "How the Decimation -in-Time  FFT Algorithm works",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/11218894.json",
+      "sha256": "ac4ae98714b4dd7655401951221f38730a1d1eb70dcade0e21ae8f82176f02a2",
+      "cueCount": 182
+    },
+    {
+      "lectureId": "11218900",
+      "title": "Introduction to Digital Filters",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218900.json",
+      "sha256": "b5cc9fa86a0f2c063bfc27952b7f77ebc6b80e2a6774af11019b3aa25d1e55ac",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "11218914",
+      "title": "The Filter Kernel",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218914.json",
+      "sha256": "e65f70f092c228b72cd92de0a0a4c74cfde54db88583f06e98381da8e5e5792a",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "11218918",
+      "title": "The Impulse,Step and Frequency response",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218918.json",
+      "sha256": "11159e24a8d0cabbe2ccec6f516b6e2e473c18033ac5bf91f621a1bc5eb37a71",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "11218930",
+      "title": "Understanding the Logarithmic scale and decibels",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218930.json",
+      "sha256": "a6d6afb6ed32bc676726026ffd9168d4ce29a515cbb343ffad83d7d593b762f0",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "11218934",
+      "title": "Information representations of a signal",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218934.json",
+      "sha256": "49bf96d10827542bb1962a53174aa7cac630b3f2ecf5830c328cfdc50c3b9397",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "11218940",
+      "title": "Time domain parameters",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218940.json",
+      "sha256": "06d5b2c9664937191a27380737a26b5e0436e19f59b38aa0d8055b66fcfc7b88",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "11218946",
+      "title": "Frequency  domain parameters",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218946.json",
+      "sha256": "943030c9c4fd5a6bf777cab19e2625375f9276d30cc6fd9752d476017f359a6b",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "11218948",
+      "title": "Designing digital filters using the spectral inversion method",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218948.json",
+      "sha256": "1f8552d0f6f9f752e267c1e9127ce91b40ee23184172a0ccb88aa4e81bfbfdf2",
+      "cueCount": 102
+    },
+    {
+      "lectureId": "11218958",
+      "title": "Designing digital filters using the spectral reversal method",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218958.json",
+      "sha256": "0334192d0c38046e75cf36fda5be839cbcde706c5ba2d4804c894d1c22146328",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "11218962",
+      "title": "Classification of digital filters",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/11218962.json",
+      "sha256": "6b30407b9fbc672455190ff20fa20530deb5eac6c8184a83553a6261abda4b2d",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "11218966",
+      "title": "The Moving Average Filter",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/11218966.json",
+      "sha256": "a811d9949e308293eecd9d9a322371d0e233e7d16cab39c671266d800e33c0a7",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "11218970",
+      "title": "The Multiple Pass Moving Average Filter",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/11218970.json",
+      "sha256": "918fd9f1447c4c145367b15d3d763d08310002c9972759bbbb1fef8a63993975",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "11218968",
+      "title": "The Recursive Moving Average Filter",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/11218968.json",
+      "sha256": "72810f0ce2b267a83f774323ac7f7b43381c220539c9eef588d40f9be0e1e075",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "11218986",
+      "title": "Introduction to Recursive Filters",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/11218986.json",
+      "sha256": "3fb74c0d996193f71c9a08208ce67f049783376572378099d8aee15cfdced2b6",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "11218990",
+      "title": "The Recursion Equation",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/11218990.json",
+      "sha256": "30f5da8323ff33a2f4fbacf7b543284f659f0838326872eb5a95e8039d0b581a",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "11218992",
+      "title": "The Single-Pole Recursive Filter",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/11218992.json",
+      "sha256": "ceb6c07c71ae716d1ac31005dee2b85f650d6b92661d1ce750e979b873d93933",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "11218994",
+      "title": "Digital Chebyshev Filters",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/11218994.json",
+      "sha256": "1fca3cfb424c88b1c9b5c35ade86d7dbdd358c9237144e26625a18e4343e9442",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "11219002",
+      "title": "Introduction to Windowed-Sinc Filters",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/11219002.json",
+      "sha256": "b514baa9e7cf54097f586f4e5c282466b8855f0c1d8b138f19746571290fc1aa",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "11219006",
+      "title": "The Sinc Function and the Truncated Sinc Filter",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/11219006.json",
+      "sha256": "91dd20a11d55da8a30ef96c58d7af46353d7ae2d458ffda6a8575bf1c72e3546",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "11219008",
+      "title": "The Blackman window",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/11219008.json",
+      "sha256": "c3c2b5076a3b60c3b36b08de029697fe9525c659508f97b44442c47cf81a92fa",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "11219010",
+      "title": "The Hamming and Blackman window equations",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/11219010.json",
+      "sha256": "822f744c1856d1717c7c8b39f319a53cd6f39956a7c793bc120ee46eb7586885",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "11219012",
+      "title": "Designing the Windowed Sinc filter",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/11219012.json",
+      "sha256": "d3807ba87ec2f39c3ec4ad298766f5550aa3d0dca10a2fe39cb57c573498ebc2",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "12428528",
+      "title": "Coding : Developing the Low-pass Windowed-Sinc Filter Algorithm (Part I)",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/12428528.json",
+      "sha256": "18f6babfbf7a6e6e91e26506b2df52c110caa9635c3e170b77fe9792393656b5",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "12428846",
+      "title": "Coding : Developing the Low-pass Windowed-Sinc Filter Algorithm (Part II)",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/12428846.json",
+      "sha256": "a81229fc8c9ed85d98e2142f06b777099e6b08919c9783010f5d66b2a30d73d8",
+      "cueCount": 269
+    },
+    {
+      "lectureId": "12429750",
+      "title": "Coding : Developing the Band-pass Windowed-Sinc Filter Algorithm (Part I)",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/12429750.json",
+      "sha256": "cd00e35dab7ffb79d5940ec33d7243ee8e29bfc66c27eaae3ff6d6185907aab8",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "12430760",
+      "title": "Coding : Developing the Band-pass Windowed-Sinc Filter Algorithm (Part II)",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/12430760.json",
+      "sha256": "11fb9f9f613644e1a5914ab7e72701786fe747298ebdea152389856897da4004",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "12432210",
+      "title": "Coding : Developing the Band-pass Windowed-Sinc Filter Algorithm (Part III)",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/12432210.json",
+      "sha256": "da6d74a39c1f9a05fe56811bc2247263c26f86d659582601913efc4338b277c8",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "12433970",
+      "title": "Coding : Developing the Band-pass Windowed-Sinc Filter Algorithm (Part IV)",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/12433970.json",
+      "sha256": "d395b04e255358b218c5987547ab145efe6f26408ae80324a96ee416a9d4cded",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "12434028",
+      "title": "Coding : Developing the Band-pass Windowed-Sinc Filter Algorithm (Part V)",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/12434028.json",
+      "sha256": "a150ccaf51b04491e444e537ab833231ff0eed47158c97d1fe96825101df83e6",
+      "cueCount": 59
+    }
+  ]
+}
